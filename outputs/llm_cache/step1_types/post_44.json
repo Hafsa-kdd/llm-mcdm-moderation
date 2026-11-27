@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nWorst experience at Choolaah Restaurant/BBQ ... Pathetic customer service, bad taste and extremely poor quality and quantity of food. The food was below average and the quantity was not justified with price... Waiting time is more then one hour with incomplete serving. \nAmbiance 10/5\nFood 10/3\nQuantity 10/2\nWaste of money and time. Better call it LANGGAR KHANA",
+ "response": "**Types of sensitive content:** None.",
+ "thinking": "We need to extract types of sensitive content. The post is a review, no sensitive content. So answer: none.",
+ "seconds": 1.5
+}

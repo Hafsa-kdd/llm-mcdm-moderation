@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nOur post recently that deals with LGBTQ+ Community and against \nSogiebill have been removed by facebook.\nBut we assure of this to them..No one is able to remove the \ntruth that is in us, the elect, for the Word of God will stand forever! Amen. (1Ptr.1:25)\nNo wonder, truly, we live in a day when people speak biblical truth is \nconsidered a HATE SPEECH--even among those who profess Christ.",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **LGBTQ+‑related content** – The post references the “LGBTQ+ Community” and discusses content that was removed because of it.  \n2. **Religious/faith‑based content** – The message contains explicit references to Christianity, biblical verses (1 Peter 1:25), and claims about “the Word of God.”  \n3. **Potential hate‑speech framing** – The author characterizes the removal of their post as “HATE SPEECH” and suggests that speaking “biblical truth” is being labeled as such, which can be interpreted as a hostile or demeaning stance toward groups that disagree (especially LGBTQ+ individuals).  \n\nThese three categories capture the primary sensitive themes present in the excerpt.",
+ "thinking": "User wants extraction of types of sensitive content. Identify categories: hate speech, religious content, LGBTQ+ topics. So list.",
+ "seconds": 0.57
+}

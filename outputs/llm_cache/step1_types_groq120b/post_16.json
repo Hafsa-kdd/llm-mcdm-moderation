@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nShoutout to all the women out there who experienced sexual harassment, domestic violence, r*pe, and assault from men. We kept fighting despite the trauma and injustice, and the system’s f*cked up for staying silent about the truth on these predators. Almost every woman I know had been sexually abused or raped once in their lifetime, and we never got justice because no one stood up or believed in us. These men weren’t sorry when they put us through hell. While they sleep peacefully at night, we do our best to survive. I just want every woman reading this know that you are not your abuser’s victim forever. You’re not alone.",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **Sexual Harassment**  \n2. **Domestic Violence**  \n3. **Rape / Sexual Assault**  \n4. **Physical Assault**  \n5. **Trauma and Psychological Harm**  \n6. **Discussion of Abuse Victims and Perpetrators**  \n7. **Systemic Injustice / Criticism of Legal or Institutional Failures**  ",
+ "thinking": "We need to list types of sensitive content: sexual harassment, domestic violence, rape, assault, trauma, etc.",
+ "seconds": 0.45
+}

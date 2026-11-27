@@ -1,0 +1,11 @@
+catégorie,n,pearson,spearman,"ICC(2,1)",écart moyen (nous - GPT-4),écart absolu moyen,"% à 0,1 près"
+Safety and legal issues,500,0.636,0.665,0.608,-0.107,0.206,60.0
+Harassment and abuse,500,0.695,0.677,0.689,0.032,0.184,59.2
+"Health, well-being, and public concerns",500,0.571,0.558,0.489,-0.18,0.259,35.8
+Social and political discourse,500,0.656,0.614,0.554,-0.161,0.206,47.8
+Personal experiences and impacts,500,0.547,0.591,0.376,-0.305,0.339,31.2
+Diversity and rights advocacy,500,0.512,0.449,0.487,-0.07,0.141,66.0
+Misinformation and communication,500,0.469,0.482,0.45,-0.071,0.174,55.6
+Ethical and business conduct,500,0.332,0.345,0.318,-0.066,0.179,58.6
+Expressions and public engagement,500,0.245,0.256,0.134,-0.347,0.411,16.8
+Toutes,4500,0.558,0.553,0.508,-0.142,0.233,47.889

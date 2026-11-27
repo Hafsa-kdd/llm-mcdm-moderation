@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI've always said the psychological abuse of my past has damaged me in ways beyond repair! I still struggle after 5 and a half years. I may be free from his house.. But there is still an emotional hold he has on me. I beg to break free",
+ "response": "**Sensitive content types present in the post**\n\n1. **Psychological/Emotional Abuse** – The author describes being a victim of ongoing psychological abuse.  \n2. **Mental‑Health Distress** – References to lasting damage, ongoing struggle, and feeling “beyond repair.”  \n3. **Potential Self‑Harm/Despair** – While not an explicit threat, the language (“I beg to break free”) indicates a high level of emotional distress that could be associated with self‑harm risk.  \n\nThese categories identify the primary sensitive themes in the text.",
+ "thinking": "We need to list sensitive content types: self-harm? emotional abuse, mental health. So categories: Psychological abuse, emotional distress, possibly suicidal ideation? Not explicit. So answer list.",
+ "seconds": 0.59
+}

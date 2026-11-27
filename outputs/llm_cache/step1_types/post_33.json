@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nIt’s bad for anyone to run up a bill and not pay but it is even WORSE if you are a fellow seller! \nI have NEVER called anyone out on Facebook for not paying and picking up but I think I owe \nit to other sellers this time because I hear she is doing this to others as well. Heather Bailey \npurchased spots for raffles AND other items while Bray was in the hospital. \nShe owes $97 total for items she purchased over a two-day period. I never \nthought twice about her not paying and picking up the first week. We have now passed the\nTHIRD week and she is completely ghosting me. I know that she knows how it feels to be done this way and can’t believe she would treat others like this! \nI’m sure she will block me after this post so I am putting my last comment to her that I sent via Messenger in the comments. I sent it 5 hours ago and still have no response. Shame on her!",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Example from the Post | Why it Matters |\n|---|----------------------------|-----------------------|----------------|\n| 1 | **Defamation / False Accusation** | “Heather Bailey purchased spots for raffles AND other items while Bray was in the hospital.” | Accusing someone of wrongdoing (non‑payment, ghosting) that may harm their reputation. |\n| 2 | **Harassment / Threatening Language** | “I’m sure she will block me after this post so I am putting my last comment to her that I sent via Messenger in the comments.” | Implying future negative actions or retaliation. |\n| 3 | **Personal Information Disclosure** | “Heather Bailey” (full name) and “Bray” (hospital context). | Revealing identities that could be used to locate or target the individuals. |\n| 4 | **Financial Dispute / Payment Issue** | “She owes $97 total for items she purchased over a two-day period.” | Publicly airing a monetary disagreement that could be sensitive. |\n| 5 | **Public Shaming / Embarrassment** | “Shame on her!” | Intentionally humiliating the individual in a public forum. |\n| 6 | **Potential Privacy Violation** | Mention of “Bray was in the hospital.” | Sharing private health-related information about a third party. |\n\nThese categories represent the types of sensitive content present in the post, which could trigger moderation or privacy concerns.",
+ "thinking": "Need to list types of sensitive content: harassment, defamation, personal info, etc.",
+ "seconds": 8.83
+}

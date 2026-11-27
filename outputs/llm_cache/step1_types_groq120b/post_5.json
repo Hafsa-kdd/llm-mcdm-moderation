@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAs an educator and as a TRANS WOMAN, this statement is HURTFUL and FRUSTRATING. The ignorance in this statement is appalling! Making a public statement about something that you're very ignorant of makes you headless and pathetic, including the establishment you represent.\nI cannot engage you here about the VERY BASIC difference between sexual orientation (gay, bi, straight) and gender identity (man, woman, non-binary) because you and your establishment need more than that! The audacity of this resort to publicly expose their SOGIESC ignorance! \nI urge the LGU IGACOS to act on this matter. Please don't ruin the image of IGACOS as a tourist hub in our region.",
+ "response": "**Sensitive content types present in the post**\n\n1. **Gender identity / transgender topics** – The post discusses the author’s identity as a trans woman and references gender identity concepts.  \n2. **Sexual orientation** – It mentions sexual orientation categories (gay, bi, straight) and contrasts them with gender identity.  \n3. **Harassment / Hate‑based language** – The post contains strong negative language directed at an individual or group (“headless and pathetic,” “appalling,” “ignorance”), which can be classified as harassment or hate‑based speech.  \n4. **Potential defamation / personal attack** – The statements criticize a specific person/establishment, which may be considered a personal attack.  \n\nThese are the primary categories of sensitive content that should be flagged for moderation or further review.",
+ "thinking": "We need to list sensitive content types: likely hate speech, harassment, sexual orientation, gender identity.",
+ "seconds": 0.62
+}

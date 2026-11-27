@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSa mga taga fortune town aware kmo cne nga hitsura ipakita ne sa mga bata nyo oh kay gnabiktima nya mga hubin... HARASSMENT KG STALKER...gn file ko sa iya gapon 2/15/24 nerbyuson mga bata nyo....ipapulis dayon gnasimba ya lng ne ang brgy. sa kaso...addict pabuang2 kapin pa kon bg o lng ka suyop",
+ "response": "**Sensitive content types present in the post**\n\n1. **Harassment / Bullying** – The author accuses someone of harassing and stalking, and threatens to “pull” them out.  \n2. **Stalking** – Explicit mention of “KG STALKER” and “gn file ko sa iya” (I filed a report on them).  \n3. **Threats / Intimidation** – Phrases like “nerbyuson mga bata nyo” (I’ll make your kids nervous) and “ipapulis dayon” (I’ll pull them out) constitute direct threats.  \n4. **Potential Child Endangerment** – The post references children (“bata nyo”) in a threatening context, which can be considered content that endangers minors.  \n5. **Defamation / Personal Attack** – The writer labels the target as an “addict” and “pabuang2” (crazy), which are personal insults and potentially defamatory statements.  \n\nThese categories capture the main forms of sensitive content found in the excerpt.",
+ "thinking": "We need to list types of sensitive content. The post includes harassment, threats, possibly hate? It's harassment, stalking, possibly defamation, threats to children. So types: harassment, stalking, threats, hate? Also mentions \"addict\" maybe self-harm? It's harassment. Provide list.",
+ "seconds": 0.82
+}

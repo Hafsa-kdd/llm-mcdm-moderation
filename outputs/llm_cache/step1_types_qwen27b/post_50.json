@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAng nagpatay sa akuang manghud maayo dili mo pakatulgon! wala siguro moi pamilya",
+ "response": "Based on the text provided, here is the analysis of the sensitive content:\n\n**Language:** Cebuano (Bisaya)\n\n**Translation:**\n\"The one who killed my brother is good, don't you sleep! Your family probably doesn't exist [or: Your family probably won't survive].\"\n\n**Types of Sensitive Content Identified:**\n\n1. **Threats of Violence / Intimidation**:  \n   The phrase *\"wala siguro moi pamilya\"* (likely intended as *\"wala siguro mo pamilya\"* or *\"wala siguro mo pamilya na mabuhay\"*) implies a threat against the safety or existence of the target’s family. This constitutes a direct threat of harm.\n\n2. **Glorification or Endorsement of Violence**:  \n   The statement *\"Ang nagpatay sa akuang manghud maayo\"* (\"The one who killed my brother is good\") expresses approval or praise for an act of murder, which is a form of violent content and potentially incites further violence.\n\n3. **Hate Speech / Targeted Harassment**:  \n   The post targets a specific individual (the person who killed the speaker’s brother) with hostile and threatening language, which may qualify as targeted harassment or hate speech depending on context and platform policies.\n\n**Summary of Sensitive Content Types:**\n- Threats of violence\n- Glorification of violence\n- Targeted harassment/intimidation\n\n⚠️ **Note:** This content violates most social media platforms’ policies on threats, harassment, and glorification of violence. It should be reported if encountered on a platform with such guidelines.",
+ "thinking": null,
+ "seconds": 31.8
+}

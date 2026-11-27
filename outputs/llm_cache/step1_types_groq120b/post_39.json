@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMake all the mistakes in this life but falling in love with a Lawyer or Doctor is where you should draw the line.",
+ "response": "The post does not contain any of the defined categories of sensitive content (e.g., hate speech, harassment, self‑harm, sexual content, graphic violence, extremist propaganda, or other disallowed material). Therefore, there are **no sensitive content types** to extract from this text.",
+ "thinking": "User wants to extract types of sensitive content. The post: \"Make all the mistakes ... falling in love with a Lawyer or Doctor is where you should draw the line.\" Sensitive content? Possibly no. It's about relationships, professions. No hate, no violence, no self-harm. So answer: none.",
+ "seconds": 0.43
+}

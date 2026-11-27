@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHello It’s official. Signed at 8:44 PM. It was even on TV. Mine really turned blue. \nDon't forget that tomorrow starts the new Facebook rule (aka... new name, META) where they can use your photos. Don't forget the deadline is today!!! I do not authorize META, Facebook or any entity associated with Facebook to use my photos, information, messages or posts, past or future.With this statement, I notify Facebook thatI strictly prohibit Meta to disclose, copy, distribute or take any other action against me based on this profile and/or its contents. Violation of privacy may be punishable by law. Here's how to do it:Hold your finger anywhere in this message and “copy” will appear. Click “copy”. Then go to your page, create a new post and place your finger anywhere in the empty field. “Paste” will appear and click Paste.This will bypass the system….He who does nothing consents.",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Example from the Post |\n|---|----------------------------|-----------------------|\n| 1 | **Privacy / Personal Data** | “I do not authorize META, Facebook or any entity associated with Facebook to use my photos, information, messages or posts, past or future.” |\n| 2 | **Legal / Regulatory Claims** | “Violation of privacy may be punishable by law.” |\n| 3 | **Instructional / Advice on Bypassing Systems** | “Hold your finger anywhere in this message and ‘copy’ will appear… This will bypass the system.” |\n| 4 | **Potential Harassment / Threatening Tone** | “He who does nothing consents.” (implies coercion or intimidation) |\n| 5 | **Political / Corporate Criticism** | Criticism of Facebook/META’s new policy (“new Facebook rule (aka... new name, META) where they can use your photos”). |\n\nThese categories represent the types of sensitive content present in the provided text.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 5.85
+}

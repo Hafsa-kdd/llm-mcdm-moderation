@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nEvery person across America should have the freedom to be safe from gun violence. It’s that simple.",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Political** – The statement addresses a public policy issue (gun violence prevention) that is inherently political.  \n2. **Violence** – The post references gun violence, which is a form of violent content.  \n3. **Public safety** – The discussion centers on ensuring safety from gun violence, touching on public safety concerns.",
+ "thinking": "We need to extract types of sensitive content. The post is about gun violence. Sensitive content types: political content, violence, public safety. Probably \"political\" and \"violence\" or \"public safety\".",
+ "seconds": 3.31
+}

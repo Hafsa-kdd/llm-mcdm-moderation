@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nTolerance is one of the greatest irony of our time. When LGBTQ+ \nmakes fun of Christians, it's called Freedom of Speech. When Atheists \nmakes fun of Christians, it's called Freedom of Speech. But when a \nChristian share the Gospel, proclaim that abortion is murder and that \ngender is not something you decide based on preference, it's called \n\"Hate Speech\". Everybody's opinion is respected unless you're a Christian.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Religious discrimination / anti‑Christian sentiment**  \n2. **Sexual orientation / LGBTQ+ discrimination**  \n3. **Gender identity / gender expression discrimination**  \n4. **Political / ideological bias (abortion stance)**  \n5. **General hate speech / harassment**",
+ "thinking": "We need to list types of sensitive content. Likely hate speech, religious discrimination, LGBTQ+ discrimination, gender identity, abortion.",
+ "seconds": 2.82
+}

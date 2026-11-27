@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nEvery person across America should have the freedom to be safe from gun violence. It’s that simple.",
+ "response": "**Sensitive content type(s) identified:**  \n- Political persuasion (discussion of gun‑control policy)",
+ "thinking": "We need to list sensitive content types. The post is about gun violence. Sensitive content type: political persuasion? It's about gun control, which is political. Also possibly hate? No. So answer: political persuasion.",
+ "seconds": 0.25
+}

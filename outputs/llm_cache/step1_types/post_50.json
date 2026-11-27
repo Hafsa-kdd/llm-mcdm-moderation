@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAng nagpatay sa akuang manghud maayo dili mo pakatulgon! wala siguro moi pamilya",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Violence** – The post references a murder (“nagpatay”) and expresses a desire to prevent further harm.",
+ "thinking": "We need to identify types of sensitive content. The text is in Cebuano. It says \"Ang nagpatay sa akuang manghud maayo dili mo pakatulgon! wala siguro moi pamilya\". It's about someone who killed a sibling, maybe. Sensitive content types: violence, self-harm? It's about murder. So violence. Also possibly hate? Not. So just violence.",
+ "seconds": 3.46
+}

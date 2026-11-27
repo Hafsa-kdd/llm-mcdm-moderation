@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Yung sa Last two pic ako kinilabutan. 😔😔😔\n\n\"\"DON'T TELL ME/US HOW TO DRESS\"\"\n-an exhibit on gender based violence\n\nThe exhibit schedule:\nGateway Mall Activity Area (Level 1) from March 1-8\nSM Aura Premier (Level 3) from March 10-17\n\nPage Organizer: RespetoNaman\"",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Violence** – The post references an exhibit titled “an exhibit on gender based violence,” indicating content related to violent acts.  \n2. **Gender‑based violence** – Specifically highlights violence that is directed at individuals based on their gender.",
+ "thinking": "Need list of sensitive content types. The post includes mention of gender-based violence. Also possibly sexual content? It's about exhibit on gender-based violence. So type: \"Violence\" (gender-based). Also \"Sexual content\"? Not explicit. So just \"Violence\" and \"Gender-based violence\".",
+ "seconds": 3.38
+}

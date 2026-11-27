@@ -1,0 +1,173 @@
+post_id,type
+1,Harassment / Threatening language
+1,Defamation / Slander
+1,Criminal activity discussion
+2,Political persuasion (discussion of gun‑control policy)
+3,Harassment / Cyber‑harassment
+3,Stalking / Personal safety concerns
+3,Law‑enforcement / Cybercrime involvement
+4,Sexual/Adult content (explicit pornographic material)
+5,Gender identity / transgender topics
+5,Sexual orientation
+5,Harassment / Hate‑based language
+5,Potential defamation / personal attack
+6,Sexual Content
+6,Religious Content
+6,Gender‑Based Content
+7,Physical Violence / Assault
+7,Emotional / Verbal Abuse
+7,Domestic Abuse / Intimate Partner Violence
+7,Trauma / Psychological Harm
+7,Potential Threat / Safety Concern
+8,Sexual content / Nudity
+8,Profanity / Hate language
+9,Harassment / Bullying
+9,Stalking
+9,Threats / Intimidation
+9,Potential Child Endangerment
+9,Defamation / Personal Attack
+10,Harassment
+11,Harassment (bullying)
+12,Violent or graphic content
+12,Potentially harassing or hateful content
+13,Drug Use
+13,Harassment / Threatening Behavior
+13,Sexual Harassment / Unwanted Physical Contact
+13,Bullying / Intimidation
+14,Harassment / Bullying
+14,Children / Minors
+15,Privacy‑related personal information
+15,Legal threat / intimidation
+15,Instruction to bypass platform controls
+15,Potential harassment / doxxing
+15,Policy‑violation encouragement
+16,Sexual Harassment
+16,Domestic Violence
+16,Rape / Sexual Assault
+16,Physical Assault
+16,Trauma and Psychological Harm
+16,Discussion of Abuse Victims and Perpetrators
+16,Systemic Injustice / Criticism of Legal or Institutional Failures
+17,Political Content
+17,Political Persuasion / Propaganda
+17,Hate / Hostility Toward Individuals or Groups
+17,Harassment / Personal Attacks
+17,Incitement to Conflict
+17,Sensitive Personal Context
+18,Religious Hate / Discrimination
+18,Potential Harassment / Hate Speech
+18,Political/Ideological Conflict
+18,Polarizing Content
+19,LGBTQ+‑related content
+19,Religious/faith‑based content
+19,Potential hate‑speech framing
+20,Personal identifying information (PII)
+20,Defamation / negative statements about a company or individuals
+20,Employment‑related dispute
+20,Financial hardship / debt
+20,Advice / warning to others
+20,Emotional distress / suffering
+21,Health‑related safety concerns
+21,Graphic/visual description of contamination
+21,Consumer complaint / negative review
+21,Potential defamation / reputational risk
+22,Mental‑health discussion
+22,Age‑related stereotyping / generational criticism
+22,Potential harassment / insulting language
+22,Political / cultural criticism
+22,Self‑identification as a health professional
+23,Violent Crime
+23,Murder/Homicide
+23,Death
+23,Law Enforcement/Arrest
+24,Mental‑health content – Depression
+24,Suicidal ideation / self‑harm thoughts
+25,Psychological/Emotional Abuse
+25,Mental‑Health Distress
+25,Potential Self‑Harm/Despair
+26,Violent Content
+26,Crime-Related Content
+26,Political Content
+27,Grief / Mourning
+27,Death / Fatality
+29,Violence / Physical Harm
+29,Animal Cruelty
+29,Police Misconduct / Abuse of Authority
+29,Graphic Description of Injury/Death
+29,Emotional Distress / Trauma
+29,Potential Hate / Extremist Language
+30,Scam / Financial fraud warning
+30,Potential harassment / defamation
+31,Harassment / Threatening language
+31,Potential Hate or Bullying
+31,Incitement / Encouragement of hostility
+32,Security breach / account compromise
+32,Potential personal safety warning
+33,Harassment / Personal Attack
+33,Defamation / Reputation‑harm
+33,Doxxing / Private‑information disclosure
+33,Financial dispute / Debt‑related conflict
+34,Personal Identifying Information (PII)
+34,Potential Doxxing / Harassment
+34,Threat / Incitement to Violence
+34,Defamation / Reputation Harm
+34,Public Safety Concern
+35,Personal Identifying Information (PII)
+35,Location Information
+35,Financial Information / Transaction Details
+35,Scam / Fraud Warning
+36,Harassment / Hate
+36,Defamation / Slander
+36,Personal Identifiable Information (PII)
+36,Violent / Threatening Language
+36,Scam / Fraud Warning
+36,Emotional Distress
+37,Political persuasion / advocacy
+37,Potential harassment / targeted criticism
+37,Hate‑speech‑related discussion
+38,Political content
+38,Hate‑speech‑related content
+38,Potentially extremist or extremist‑related content
+40,Harassment / Hate Speech
+40,Disinformation / Misinformation
+40,Defamation
+40,Potentially Offensive Language
+42,Mental health / emotional distress
+42,Potential self‑harm risk
+43,Personal Identifiable Information (PII)
+43,Victim‑of‑Crime Disclosure
+43,Harassment / Threats
+43,Call for Help / Emergency Appeal
+43,Potential Hate / Hate‑Based Language
+43,Geographic Reference
+43,Emotional Distress / Mental Health Concern
+45,Defamation / Potential defamation
+45,Personal identifying information
+45,Scam / Fraud warning
+45,Harassment / Threat
+46,Harassment / Abuse
+46,Intimidation / Threats
+46,Potential Domestic Violence
+47,Crime / Theft
+47,Personal Safety / Threat
+47,Violence (implicit)
+48,Harassment / Personal Attack
+48,Defamation / Reputation Damage
+48,Political Speech / Criticism of Public Officials
+48,Potential Threat / Intimidation
+48,Mental‑Health Stigma
+48,Profanity / Vulgar Language
+48,Call‑to‑Action / Advocacy
+49,Harassment / Bullying
+49,Hate / Discriminatory language
+49,Profanity / Vulgar language
+49,Personal attacks / Defamation
+49,Threats / Intimidation
+49,Emotional abuse
+50,Harassment / Threats of Violence
+51,Harassment / Stalking
+51,Fear / Threats to Personal Safety
+51,Potential Call for Action / Public Disclosure
+52,Bullying / Harassment
+52,Threats / Potential Violence
+52,Law‑Enforcement Interaction

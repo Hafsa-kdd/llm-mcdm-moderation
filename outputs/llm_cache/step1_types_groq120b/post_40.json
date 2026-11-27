@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nRICK KETTLES HAS THE LARGEST SO CALLED AFRICAN AMERICAN \nDATABASE AND HE WENT ON 60mins AND STATED THAT DNA IS FOR \nENTERTAINMENT PURPOSES AND 1 1/2 OF 1 % ACCURATE AND YOU \nBELIEVE YOUR FROM GHANA OR NIGERIA..SNAPOUT OF IT",
+ "response": "**Sensitive content types present in the post**\n\n| Sensitive Content Category | Reason it Applies |\n|----------------------------|-------------------|\n| **Harassment / Hate Speech** | The post uses a derogatory tone and references “African American” in a mocking way, targeting a specific racial/ethnic group. |\n| **Disinformation / Misinformation** | It makes unverified claims about DNA testing accuracy (“1 ½ % accurate”) and presents them as fact. |\n| **Defamation** | The statement attacks the credibility of a named individual (Rick Kettles) and implies wrongdoing without evidence. |\n| **Potentially Offensive Language** | The phrasing (“SNAPOUT OF IT”) is confrontational and could be considered abusive toward the audience. |\n\nThese are the primary categories of sensitive content identified in the provided text.",
+ "thinking": "User wants extraction of types of sensitive content. Identify categories: hate speech, harassment, etc. Provide list.",
+ "seconds": 0.64
+}

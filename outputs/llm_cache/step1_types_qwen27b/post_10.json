@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nThis online space hasn’t been a nice place to be lately, I’ve blocked about 5 people in the past week. 🥴harassment is shit!",
+ "response": "Based on the text provided, the specific type of sensitive content mentioned is **harassment**.\n\nThe poster explicitly states, \"harassment is shit!\" and mentions blocking multiple people as a result of this behavior. While the post expresses frustration and uses mild profanity (\"shit\"), the core sensitive issue being reported is online harassment.",
+ "thinking": null,
+ "seconds": 50.36
+}

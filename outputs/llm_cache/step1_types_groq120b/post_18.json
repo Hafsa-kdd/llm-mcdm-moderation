@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nTolerance is one of the greatest irony of our time. When LGBTQ+ \nmakes fun of Christians, it's called Freedom of Speech. When Atheists \nmakes fun of Christians, it's called Freedom of Speech. But when a \nChristian share the Gospel, proclaim that abortion is murder and that \ngender is not something you decide based on preference, it's called \n\"Hate Speech\". Everybody's opinion is respected unless you're a Christian.",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **Religious Hate / Discrimination** – The post targets Christians, labeling their expression as “Hate Speech” while defending other groups’ speech, which can be interpreted as hostile or demeaning toward a particular religious group.  \n\n2. **Potential Harassment / Hate Speech** – By asserting that Christian viewpoints are unfairly labeled and implying that Christians are being singled out for negative treatment, the language may constitute harassment toward believers.  \n\n3. **Political/Ideological Conflict** – The discussion juxtaposes “Freedom of Speech” with topics like abortion and gender identity, framing opposing viewpoints as a conflict, which can be a source of ideological tension.  \n\n4. **Polarizing Content** – The post presents a stark “us vs. them” narrative that can inflame division between religious and non‑religious communities.  \n\nThese categories capture the primary sensitive elements present in the text.",
+ "thinking": "We need to list types of sensitive content: likely religious hate, harassment, etc.",
+ "seconds": 0.65
+}

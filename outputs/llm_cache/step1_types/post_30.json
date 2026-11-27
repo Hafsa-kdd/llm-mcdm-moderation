@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBeware of this cash app name this is the person that got my other page\nhacked an going around asking people for money please do not send \nno money to that cash app I do not need anything from anyone if I\never did I have family I would NEVER COME TO FACEBOOK please report that page thanks",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Fraud / Scam Alert** – The post warns about a fraudulent Cash App account and urges people not to send money.  \n2. **Personal Safety / Privacy** – The user mentions that their personal page was hacked and that they are concerned about their safety.  \n3. **Financial Advice / Warning** – The post includes a cautionary message about not sending money to a specific account.  \n4. **Social Media Security** – The user advises reporting the malicious page to protect others on the platform.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 3.54
+}

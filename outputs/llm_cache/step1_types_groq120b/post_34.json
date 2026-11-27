@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE!\nNAME: PRINCE JHAY AGBAYANI COSTALES\nSCHEME: NAGPAPANGGAP NA EMPLEYADO NG PHIL METAL PRODUCTS INC. ISA RING MAGNANAKAW. \nKUNG SINO MAN ANG MAY ALAM KUNG NASAN SIYA, IPAGBIGAY ALAM AGAD.",
+ "response": "**Types of Sensitive Content Identified**\n\n| Category | Why it applies to this post |\n|----------|-----------------------------|\n| **Personal Identifying Information (PII)** | The post reveals a full name: **“PRINCE JHAY AGBAYANI COSTALES.”** This is a direct identifier that can be used to locate or contact the individual. |\n| **Potential Doxxing / Harassment** | The message urges others to “**IPAGBIGAY ALAM AGAD**” (share information immediately) about the person’s whereabouts, effectively soliciting the public to locate and possibly confront the individual. |\n| **Threat / Incitement to Violence** | The language “**ISA RING MAGNANAKAW**” (someone who is a thief) and the call for others to find the person can be interpreted as a threat or encouragement of hostile actions against the named individual. |\n| **Defamation / Reputation Harm** | Accusing the person of being a thief without evidence can damage their reputation, qualifying as potentially defamatory content. |\n| **Public Safety Concern** | By calling for a crowd‑sourced hunt for the individual, the post creates a situation that could lead to real‑world harm or unrest. |\n\n**Summary:** The post contains multiple forms of sensitive content, primarily personal identifying information combined with calls for public action that amount to harassment, potential doxxing, and defamation.",
+ "thinking": "User wants extraction of types of sensitive content. The post includes personal name, possibly doxxing, threats. Types: personal identifying info, harassment, possibly defamation. Provide list.",
+ "seconds": 0.92
+}

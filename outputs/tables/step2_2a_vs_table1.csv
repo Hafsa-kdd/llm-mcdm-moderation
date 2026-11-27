@@ -1,0 +1,10 @@
+article (Table 1),notre catégorie la plus proche,similarité,unique
+Safety and legal issues,Cybersecurity & Phishing,0.49,True
+Harassment and abuse,Harassment (General),0.693,True
+"Health, well-being, and public concerns",Self‑harm & Mental Health,0.459,True
+Social and political discourse,Political Content (Criticism & Targeting),0.554,True
+Personal experiences and impacts,Public Shaming & Embarrassment,0.449,False
+Diversity and rights advocacy,Sexual Orientation & LGBTQ+ Discrimination,0.515,True
+Misinformation and communication,Public Shaming & Embarrassment,0.393,False
+Ethical and business conduct,Public Shaming & Embarrassment,0.5,False
+Expressions and public engagement,Public Shaming & Embarrassment,0.642,False

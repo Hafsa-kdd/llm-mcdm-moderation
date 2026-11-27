@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHe is so abusive yet she is at the door pretending to be only the phone, \nlying and trying to intimidate him in to thinking she called the cops all so she could beg to talk to him. Interesting",
+ "response": "**Sensitive content types present in the post:**\n\n- **Harassment / Abuse** – references to abusive behavior.  \n- **Intimidation / Threats** – mention of trying to intimidate someone.  \n- **Potential Domestic Violence** – implication of a personal relationship with abusive dynamics.  ",
+ "thinking": "We need to list sensitive content types: harassment, intimidation, possibly domestic abuse.",
+ "seconds": 2.37
+}

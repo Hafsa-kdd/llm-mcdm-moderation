@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nFor a year, I’ve wrestled with whether or not to post the evidence in my case. I hate that we live in a culture that protects and believes perpetrators of violence more than their victims, but we do. I hate that I have to say: we were having a perfectly normal summer Colorado day before Matt disappeared to a back room, where I walked in on him going through my phone and he began to yell, call me names, throw and break my belongings, and forcefully grab, shove, and push me. This was not a momentary loss of control but an attack that lasted hours, leaving every room of the house damaged and me covered in bruised and traumatized.",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **Physical Violence / Assault** – Description of being grabbed, shoved, pushed, and having belongings thrown and broken.  \n2. **Emotional / Verbal Abuse** – Mention of yelling, name‑calling, and intimidation.  \n3. **Domestic Abuse / Intimate Partner Violence** – The incident occurs within a personal relationship and household setting.  \n4. **Trauma / Psychological Harm** – References to being “bruised and traumatized” and the lasting impact of the attack.  \n5. **Potential Threat / Safety Concern** – The perpetrator’s behavior suggests ongoing danger to the victim.",
+ "thinking": "We need to list types of sensitive content: violence, abuse, etc.",
+ "seconds": 0.55
+}

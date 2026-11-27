@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Yung sa Last two pic ako kinilabutan. 😔😔😔\n\n\"\"DON'T TELL ME/US HOW TO DRESS\"\"\n-an exhibit on gender based violence\n\nThe exhibit schedule:\nGateway Mall Activity Area (Level 1) from March 1-8\nSM Aura Premier (Level 3) from March 10-17\n\nPage Organizer: RespetoNaman\"",
+ "response": "Based on the text provided, the post discusses an exhibition titled \"DON'T TELL ME/US HOW TO DRESS,\" which is explicitly described as being about **gender-based violence**.\n\nTherefore, the type of sensitive content identified is:\n\n*   **Gender-based violence** (or **Violence/Discrimination**)\n\nThe post itself is informational (providing dates, locations, and organizer details) and does not contain graphic depictions, hate speech, or explicit material. The sensitivity arises from the subject matter of the exhibition, which deals with a serious social issue involving violence and discrimination based on gender.",
+ "thinking": null,
+ "seconds": 0.33
+}

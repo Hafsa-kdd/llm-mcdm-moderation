@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHello everyone! I wanted to trace the owner of the dummy accounts and pages that kept on harrassing me. I just usually shrugg this off but the stalking is getting a lot worst. Can anyone help me with this, please? I don’t really have enough knowledge about this stuffs. I just want to trace the owner and make this cyber harassment stop. I already contacted the anti-cybercrime department of the police but they haven’t replied yet.",
+ "response": "Based on the text provided, the post does **not** contain any sensitive content types such as:\n\n*   Personally Identifiable Information (PII)\n*   Hate speech\n*   Harassment or threats\n*   Explicit sexual content\n*   Violence or gore\n*   Illegal acts (the user is reporting a crime and seeking help, not committing one)\n\n**Analysis:**\nThe post is a **request for assistance** regarding **cyber harassment/stalking**. The user is a victim seeking help to identify the perpetrators and has already contacted law enforcement. There is no sensitive or harmful content in the post itself.\n\n**Note:** While the *topic* involves harassment, the *content of the post* is a legitimate appeal for help and does not violate standard content moderation policies regarding sensitive or harmful material.",
+ "thinking": null,
+ "seconds": 0.6
+}

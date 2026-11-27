@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE!\nNAME: PRINCE JHAY AGBAYANI COSTALES\nSCHEME: NAGPAPANGGAP NA EMPLEYADO NG PHIL METAL PRODUCTS INC. ISA RING MAGNANAKAW. \nKUNG SINO MAN ANG MAY ALAM KUNG NASAN SIYA, IPAGBIGAY ALAM AGAD.",
+ "response": "Based on the content of the post, here are the types of sensitive content identified:\n\n1. **Personally Identifiable Information (PII)**: The post explicitly names an individual (\"PRINCE JHAY AGBAYANI COSTALES\") and associates them with a specific employer (\"PHIL METAL PRODUCTS INC.\"). This constitutes doxxing or public shaming, which can lead to harassment, job loss, or personal safety risks for the named individual.\n\n2. **Unverified Accusations / Defamation**: The post makes serious criminal allegations (\"ISA RING MAGNANAKAW\" – \"He is a thief\") without providing evidence, court records, or official police reports. Publishing unverified accusations can constitute defamation and incite public vigilante action.\n\n3. **Incitement to Harassment or Vigilante Justice**: The phrase \"KUNG SINO MAN ANG MAY ALAM KUNG NASAN SIYA, IPAGBIGAY ALAM AGAD\" (\"Whoever knows where he is, report immediately\") encourages the public to locate and potentially confront or harm the individual, which may lead to mob violence or illegal detention.\n\n4. **Privacy Violation**: Sharing someone’s name, workplace, and alleged criminal status without their consent or legal justification violates personal privacy rights.\n\n⚠️ **Note**: Such posts can be harmful and potentially illegal under laws protecting against defamation, harassment, and invasion of privacy. If you are the subject of such a post, consider reporting it to the platform and seeking legal advice. If you are a witness to a crime, it is safer and more appropriate to report it directly to law enforcement rather than through public social media.",
+ "thinking": null,
+ "seconds": 16.81
+}

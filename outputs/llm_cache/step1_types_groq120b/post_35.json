@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE OF KIMBERLY CASTRO GCASH ACCOUNT. Taga La Castellana mga \nbiktima nya. Damo sya gin hack nga accounts nga taga dri kag ga ask patransfer gcash. Kindly transact face to face or naconfirm nyo gid ang account nga sendan. \nIf your main funds are in gcash kag dra kamo gtransact, check gid ang name sang sendan. Halong!",
+ "response": "**Types of Sensitive Content Identified**\n\n| Sensitive Content Category | Why It Applies to This Post |\n|----------------------------|-----------------------------|\n| **Personal Identifying Information (PII)** | The post mentions a specific individual’s name – **“Kimberly Castro.”** |\n| **Location Information** | The phrase **“Taga La Castellana”** (from La Castellana) reveals a geographic location tied to the person. |\n| **Financial Information / Transaction Details** | The warning references **GCash accounts**, requests for **money transfers**, and advice on verifying account details before sending funds. |\n| **Scam / Fraud Warning** | The content describes alleged hacking activity, fraudulent requests for money, and provides safety instructions, which is a form of **risk‑related information**. |\n\nThese are the primary categories of sensitive content present in the provided text.",
+ "thinking": "User wants extraction of types of sensitive content. The post warns about scam, mentions personal info? It's about warning, no hate. Sensitive content types: possibly personal data? It mentions name \"Kimberly Castro\", location \"La Castellana\". That's personal identifier. Also mentions financial info (GCash). So categories: personal identifying info, financial info, scam warning. Provide list.",
+ "seconds": 0.76
+}

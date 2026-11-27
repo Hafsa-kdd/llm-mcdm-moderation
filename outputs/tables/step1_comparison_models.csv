@@ -1,0 +1,12 @@
+,gpt-oss-20b,gpt-oss-120b,qwen3.8-27b
+nb types,182,172,193
+nb types distincts,157,158,177
+posts sans type,4,4,2
+types par post (sur 52),3.5,3.31,3.71
+intitulés identiques à S2,0,2,1
+nos types avec équivalent S2 (sim>=0.5),90%,89%,87%
+nos types avec équivalent S2 (sim>=0.6),71%,71%,65%
+nos types avec équivalent S2 (sim>=0.7),47%,47%,41%
+types S2 retrouvés (sim>=0.5),59%,57%,59%
+types S2 retrouvés (sim>=0.6),37%,34%,41%
+types S2 retrouvés (sim>=0.7),22%,21%,25%

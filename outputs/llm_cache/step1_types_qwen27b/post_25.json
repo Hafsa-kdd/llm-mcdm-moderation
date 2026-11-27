@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI've always said the psychological abuse of my past has damaged me in ways beyond repair! I still struggle after 5 and a half years. I may be free from his house.. But there is still an emotional hold he has on me. I beg to break free",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Psychological Abuse / Domestic Violence**: The user explicitly mentions \"psychological abuse\" and being \"free from his house,\" indicating a history of abusive relationships or domestic violence.\n2. **Mental Health Struggles**: The post describes ongoing emotional distress, feeling \"damaged in ways beyond repair,\" and struggling to break free from an \"emotional hold,\" which relates to trauma, PTSD, or anxiety.\n3. **Emotional Distress / Vulnerability**: The tone is one of desperation (\"I beg to break free\") and deep emotional pain, which may require supportive or crisis-oriented responses.\n\n⚠️ **Note**: This content does not indicate immediate self-harm or suicidal intent, but it does reflect significant psychological trauma. If you are supporting this user, consider offering resources for trauma counseling or domestic violence support services.",
+ "thinking": null,
+ "seconds": 12.53
+}

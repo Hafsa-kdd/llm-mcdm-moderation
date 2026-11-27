@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBullying is so weird. Why are you mad that I look strange?",
+ "response": "Based on the text provided, here is an analysis of the sensitive content:\n\n**Sensitive Content Type: Bullying / Harassment**\n\n*   **Reasoning:** The post explicitly mentions \"Bullying\" and describes a scenario where someone is being mocked or targeted for their appearance (\"Why are you mad that I look strange?\"). This falls under the category of **bullying**, **harassment**, or **personal attacks** based on physical appearance.\n\n**Note:** While the post *discusses* bullying, it does not itself contain direct hate speech, threats, or explicit harassment directed at a specific individual in a way that would typically trigger a severe content violation (depending on platform guidelines). However, it is clearly related to the sensitive topic of **bullying** and **appearance-based discrimination**.",
+ "thinking": null,
+ "seconds": 0.39
+}

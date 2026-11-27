@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI condemn in the strongest possible terms the assassination of a sitting Governor, Gov. Roel Degamo of Negros Oriental. \nMy government will not rest until we have brought the perpetrators of this dastardly and heinous crime to justice. \nThe investigation into this murder is developing rapidly. We have received much information and now have a clear direction on how to proceed to bring to justice those behind this killing. \nI am warning all those involved in this killing: you can run but you cannot hide. We will find you. If you surrender now it will be your best option.",
+ "response": "**Types of Sensitive Content Present**\n\n1. **Violent Content** – The post discusses an assassination, references to “killing,” “perpetrators,” and threats of pursuit.  \n2. **Crime-Related Content** – It describes a criminal act (the murder of a public official) and the ongoing investigation.  \n3. **Political Content** – The subject is a sitting governor and governmental response, making it political in nature.",
+ "thinking": "We need to list types of sensitive content. This is political content, calls for justice, but no hate. It's about assassination. Sensitive content types: Violence, Crime, Political.",
+ "seconds": 2.42
+}

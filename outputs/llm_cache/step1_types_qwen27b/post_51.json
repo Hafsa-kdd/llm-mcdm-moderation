@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI won’t be able to be quiet about this stalking and harassment anymore and I won’t live in fear of him. So I’m posting this because often that’s all you have left, you can do.",
+ "response": "Based on the text provided, the types of sensitive content identified are:\n\n*   **Stalking**\n*   **Harassment**\n*   **Fear/Threats to personal safety** (implied by \"live in fear of him\")\n\nThese fall under broader categories such as **personal safety concerns**, **victimization**, and **interpersonal conflict/abuse**.",
+ "thinking": null,
+ "seconds": 24.29
+}

@@ -1,0 +1,17 @@
+# Dépendances de l'application Streamlit (lues en priorité par Streamlit Community Cloud,
+# car ce fichier est dans le même dossier que streamlit_app.py).
+# Volontairement plus léger que le requirements.txt de la racine, qui sert aux notebooks :
+# pas de sentence-transformers (PyTorch, trop lourd pour le serveur gratuit), ni seaborn, ni pytest.
+# Versions figées : ce sont celles avec lesquelles l'application et les tests ont été validés
+# (le k-means doit redonner exactement les mêmes profils).
+streamlit==1.67.0
+altair==6.3.0
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+openpyxl==3.1.5
+pyyaml==6.0.3
+tqdm==4.70.1
+groq==1.7.0
+ollama==0.6.3

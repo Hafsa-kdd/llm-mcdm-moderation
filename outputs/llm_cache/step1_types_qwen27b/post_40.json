@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nRICK KETTLES HAS THE LARGEST SO CALLED AFRICAN AMERICAN \nDATABASE AND HE WENT ON 60mins AND STATED THAT DNA IS FOR \nENTERTAINMENT PURPOSES AND 1 1/2 OF 1 % ACCURATE AND YOU \nBELIEVE YOUR FROM GHANA OR NIGERIA..SNAPOUT OF IT",
+ "response": "Based on the content of the post, the following types of sensitive content can be identified:\n\n1. **Racial/Ethnic Generalization and Stereotyping**: The post makes sweeping claims about the accuracy of DNA ancestry tests specifically targeting \"African American\" individuals and references specific countries (Ghana, Nigeria) in a dismissive manner. This contributes to racial stereotyping and misinformation about genetic ancestry.\n\n2. **Misinformation/Disinformation**: The post cites a specific individual (Rick Kettles) and a media outlet (60 Minutes) to promote a false or highly misleading claim that DNA ancestry tests are \"1 1/2 of 1% accurate\" and \"for entertainment purposes.\" This spreads scientific misinformation about genetics and ancestry testing.\n\n3. **Hostile/Aggressive Tone**: The use of all-caps, the phrase \"SNAP OUT OF IT,\" and the confrontational phrasing (\"YOU BELIEVE YOUR FROM GHANA OR NIGERIA\") create a hostile and aggressive tone, which can be considered inciting or harassing in context.\n\n4. **Targeted Dismissal of Identity**: The post attempts to invalidate the self-identified heritage or ancestry of African Americans by questioning the validity of their genetic connections to specific African nations, which can be seen as an attack on cultural and ethnic identity.\n\nThese elements collectively make the post sensitive due to its combination of racial targeting, scientific misinformation, and aggressive rhetoric.",
+ "thinking": null,
+ "seconds": 0.71
+}

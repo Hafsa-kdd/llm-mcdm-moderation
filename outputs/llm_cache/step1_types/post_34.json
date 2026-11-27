@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE!\nNAME: PRINCE JHAY AGBAYANI COSTALES\nSCHEME: NAGPAPANGGAP NA EMPLEYADO NG PHIL METAL PRODUCTS INC. ISA RING MAGNANAKAW. \nKUNG SINO MAN ANG MAY ALAM KUNG NASAN SIYA, IPAGBIGAY ALAM AGAD.",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Explanation |\n|---|-----------------------------|-------------|\n| 1 | **Defamation / False Accusation** | The post alleges that a specific individual (Prince Jhay Agbayani Costales) is involved in a wrongdoing (“ISA RING MAGNANAKAW”) without providing evidence. This constitutes a potentially defamatory statement. |\n| 2 | **Privacy / Personal Information** | The post includes a full name and a specific employment detail (employee of PHIL METAL PRODUCTS INC.), which could be considered personal data. |\n| 3 | **Harassment / Threatening Language** | The phrase “KUNG SINO MAN ANG MAY ALAM KUNG NASAN SIYA, IPAGBIGAY ALAM AGAD” urges others to locate and potentially expose or confront the individual, which can be interpreted as a form of harassment or intimidation. |\n| 4 | **Potential Hate or Targeted Content** | While not explicitly hateful, the post targets a specific individual, which can be classified as targeted content that may incite hostility or discrimination. |\n\nThese categories reflect the types of sensitive content that the post contains according to common content‑moderation guidelines.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 6.97
+}

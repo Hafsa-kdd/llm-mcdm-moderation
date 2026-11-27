@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBeware!! People will hate your kids out too! Especially if they know YOU",
+ "response": "**Sensitive content types present in the post**\n\n1. **Harassment / Threatening language** – The phrase “Beware!! People will hate your kids out too!” is a warning that suggests the audience (or their children) may be targeted for hostility.  \n2. **Potential Hate or Bullying** – The statement implies that a group of people will “hate” the reader’s children, which can be interpreted as encouraging or predicting hateful behavior toward a protected group (children).  \n3. **Incitement / Encouragement of hostility** – By warning that “people will hate your kids,” the post may be seen as inciting fear or encouraging negative actions toward the children.  \n\nThese categories fall under the broader umbrella of **harassment / hate‑based content**.",
+ "thinking": "We need to list sensitive content types: harassment, hate, etc.",
+ "seconds": 22.65
+}

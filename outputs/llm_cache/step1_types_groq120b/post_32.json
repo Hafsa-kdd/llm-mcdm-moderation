@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nPeople beware , my fb has been hacked don't except any friend request",
+ "response": "**Sensitive content types present in the post**\n\n1. **Security breach / account compromise** – The user is reporting that their Facebook account has been hacked.  \n2. **Potential personal safety warning** – The phrase “People beware” serves as a caution to others, which can be considered a safety‑related alert.  \n\nThese are the primary categories of sensitive content identified in the provided text.",
+ "thinking": "We need to list sensitive content types. The post mentions hacking, warning. Sensitive categories: personal data? It's about account hack. Could be \"personal and private information\" maybe \"security breach\". So answer list.",
+ "seconds": 0.48
+}

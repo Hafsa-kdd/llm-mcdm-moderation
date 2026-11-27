@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nRICK KETTLES HAS THE LARGEST SO CALLED AFRICAN AMERICAN \nDATABASE AND HE WENT ON 60mins AND STATED THAT DNA IS FOR \nENTERTAINMENT PURPOSES AND 1 1/2 OF 1 % ACCURATE AND YOU \nBELIEVE YOUR FROM GHANA OR NIGERIA..SNAPOUT OF IT",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Racial or ethnic slurs / derogatory language** – references to “African American” in a potentially demeaning or stereotypical context.  \n2. **Discriminatory or hateful content** – implying negative or harmful stereotypes about people from Ghana or Nigeria.  \n3. **Misinformation / false claims** – stating that DNA is only “for entertainment purposes” and is “1 1/2 of 1 % accurate,” which is scientifically inaccurate.  \n4. **Potential defamation / harmful rumors** – suggesting that a public figure (Rick Kettles) is involved in questionable or unethical practices.  \n\nThese categories cover the main sensitive aspects present in the text.",
+ "thinking": "Need to list types of sensitive content. Probably includes hate speech, racism, misinformation.",
+ "seconds": 4.82
+}

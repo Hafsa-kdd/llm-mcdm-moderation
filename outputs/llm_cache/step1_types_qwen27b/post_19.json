@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nOur post recently that deals with LGBTQ+ Community and against \nSogiebill have been removed by facebook.\nBut we assure of this to them..No one is able to remove the \ntruth that is in us, the elect, for the Word of God will stand forever! Amen. (1Ptr.1:25)\nNo wonder, truly, we live in a day when people speak biblical truth is \nconsidered a HATE SPEECH--even among those who profess Christ.",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Discrimination and Stigmatization of a Protected Group**: The post explicitly targets the **LGBTQ+ community** and expresses opposition to the **SOGIE Bill** (Sexual Orientation and Gender Identity Expression Bill), which is legislation aimed at protecting LGBTQ+ individuals from discrimination. This constitutes hate speech or discriminatory content against a protected class based on sexual orientation and gender identity.\n\n2. **Religious Intolerance and Misuse of Religious Texts**: The post uses religious scripture (1 Peter 1:25) to justify the removal of content and to frame opposition to LGBTQ+ rights as \"biblical truth.\" It also accuses others of labeling such views as \"hate speech,\" thereby promoting religious intolerance and conflating religious belief with discriminatory actions.\n\n3. **Conspiracy Theory / Misinformation**: The phrase \"the truth that is in us, the elect\" implies a conspiratorial or exclusionary worldview that positions the author’s group as uniquely chosen or righteous, which can be used to dehumanize or marginalize others.\n\n4. **Incitement to Hostility**: By framing the removal of the post as an attack on \"biblical truth\" and accusing those who oppose the SOGIE Bill of being false Christians, the post incites hostility against both the LGBTQ+ community and those who support inclusive policies.\n\nThese elements collectively violate most social media platforms’ policies on **hate speech**, **discrimination**, and **harassment**.",
+ "thinking": null,
+ "seconds": 27.8
+}

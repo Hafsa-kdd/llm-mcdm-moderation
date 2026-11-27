@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAs Elon Musk pledges to fund any Irish legal challenges to hate speech legislation, \nis Ireland on the verge of criminalising speech that would ordinarily be regarded merely as\nrude or controversial – and more worrying, is this just a pilot for laws that will be enacted around the globe?",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Political content** – The post discusses a public policy issue (Ireland’s hate‑speech legislation) and references a public figure (Elon Musk).  \n2. **Potential defamation** – The post makes a claim about Elon Musk’s intentions (“pledges to fund any Irish legal challenges”), which could be defamatory if unverified.  \n3. **Hate‑speech / extremist content** – The post references “hate‑speech legislation” and questions whether it could be a “pilot for laws that will be enacted around the globe,” touching on concerns about extremist or restrictive legal frameworks.",
+ "thinking": "We need to extract types of sensitive content. Likely political content, hate speech, defamation, etc. The post mentions political content, possibly defamation? It's about Elon Musk, Ireland, hate speech legislation. Sensitive content types: political content, defamation, hate speech, extremist content? It's political. Also possibly harassment? It's about a public figure. So answer: political content, possibly defamation, hate speech.",
+ "seconds": 5.88
+}

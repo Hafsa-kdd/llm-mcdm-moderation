@@ -1,0 +1,23 @@
+llm:
+  provider: ollama
+  model: gpt-oss:20b
+  temperature: 0
+  seed: 42
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  cache: outputs/llm_cache
+  figures: outputs/figures
+  tables: outputs/tables
+
+kmeans:
+  k: 8              # valeur de l'article
+  k_range: [2, 15]  # pour la courbe Davies-Bouldin
+  n_init: 10        # max_runs RapidMiner
+  max_iter: 100
+  random_state: 5000
+  normalize: false  # RapidMiner : normalize = false
+
+todim:
+  theta: 1.0

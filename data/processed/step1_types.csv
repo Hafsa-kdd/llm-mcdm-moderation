@@ -1,0 +1,183 @@
+post_id,type
+1,Defamation
+1,Harassment
+2,Political
+2,Violence
+2,Public safety
+3,Cyber Harassment / Stalking
+3,Threat of Self‑Harm / Urgent Help Request
+3,Legal/Police Interaction
+4,Sexual / Pornographic content
+5,Harassment / Hate Speech
+5,Transphobic Content
+6,Sexual content
+6,Harassment / Hate‑speech
+6,Religious content
+7,Violence / Physical Abuse
+7,Sexual Harassment / Abuse
+7,Trauma / PTSD
+7,Domestic Abuse
+7,Victim‑Suffering / Victim‑Blaming
+8,Sexual content
+8,Nudity / explicit sexual imagery
+8,Sexual solicitation
+9,Harassment
+9,Stalking
+9,Sexual or exploitative content
+9,Potential drug‑related content
+10,Harassment
+11,Harassment / Bullying
+12,Violence
+12,Gender‑based violence
+13,Violence / Physical Threats
+13,Harassment / Bullying
+13,Sexual Harassment / Inappropriate Touching
+13,Drug Use / Substance Abuse
+13,Discrimination / Hate
+14,Bullying / Harassment
+14,Child Welfare / Abuse
+14,Mental Health / Emotional Distress
+15,Privacy / Personal Data
+15,Legal / Regulatory Claims
+15,Instructional / Advice on Bypassing Systems
+15,Potential Harassment / Threatening Tone
+15,Political / Corporate Criticism
+16,Sexual violence / assault
+16,Domestic violence
+16,Trauma / psychological harm
+16,Systemic injustice / abuse of power
+16,Violent or threatening language
+17,Hate Speech / Harassment
+17,Political Persuasion / Propaganda
+17,Defamation / Personal Attacks
+17,Incitement / Encouragement of Negative Behavior
+17,Political Targeting / Targeted Harassment
+18,Religious discrimination / anti‑Christian sentiment
+18,Sexual orientation / LGBTQ+ discrimination
+18,Gender identity / gender expression discrimination
+18,Political / ideological bias (abortion stance)
+18,General hate speech / harassment
+19,Hate Speech
+19,Harassment / Targeted Hate
+19,Religious Discrimination
+19,Potentially Violent or Threatening Language
+20,Personal Identifiers
+20,Employment/Salary Information
+20,Negative Workplace Experience / Harassment
+20,Financial Hardship / Debt
+20,Advice/Warning to Others
+21,Graphic or explicit food contamination
+21,Health‑hazard / food‑borne illness claim
+21,Graphic or potentially disturbing imagery
+21,Accusatory or defamation content
+21,Personal grievance / complaint
+22,Harassment / Hate Speech
+22,Discriminatory Language
+22,Political / Ideological Criticism
+22,Self‑harm / Mental Health
+22,Medical / Health Claims
+22,Privacy / Personal Data
+22,Copyright / Intellectual Property
+23,Violence
+23,Criminal activity
+23,Graphic detail
+23,Potential defamation
+24,Mental Health / Depression
+24,Self‑esteem / Self‑worth
+24,Emotional distress / Negative self‑talk
+25,Mental/Emotional Health
+25,Domestic/Relationship Abuse
+25,Personal Vulnerability
+26,Violence / Vengeance
+26,Political Content
+26,Threats / Intimidation
+26,Harassment / Hate
+29,Violence / Physical Harm
+29,Graphic Violence / Graphic Content
+29,Animal Abuse / Cruelty
+29,Police Misconduct / Abuse of Authority
+29,Emotional Distress / Trauma
+29,Legal / Investigative Content
+29,Political / Law Enforcement Criticism
+30,Fraud / Scam Alert
+30,Personal Safety / Privacy
+30,Financial Advice / Warning
+30,Social Media Security
+31,Harassment / Hate Speech
+31,Bullying / Targeted Harassment
+32,Personal Data Breach / Account Compromise
+32,Cybersecurity Threat / Phishing Warning
+32,Privacy Violation
+33,Defamation / False Accusation
+33,Harassment / Threatening Language
+33,Personal Information Disclosure
+33,Financial Dispute / Payment Issue
+33,Public Shaming / Embarrassment
+33,Potential Privacy Violation
+34,Defamation / False Accusation
+34,Privacy / Personal Information
+34,Harassment / Threatening Language
+34,Potential Hate or Targeted Content
+35,Fraud / Scam Alert
+35,Financial Advice / Transaction Guidance
+35,Personal / Community Targeting
+35,Potentially Harmful Advice
+36,Fraud / Scam Claims
+36,Emotional Manipulation / Exploitation
+36,Violence / Physical Threat
+36,Public Shaming / Call to Action
+36,Potential Defamation
+37,Political content
+37,Potentially harassing or antagonistic language
+38,Political content
+38,Potential defamation
+38,Hate‑speech / extremist content
+40,Racial or ethnic slurs / derogatory language
+40,Discriminatory or hateful content
+40,Misinformation / false claims
+40,Potential defamation / harmful rumors
+41,Depression / Low mood
+41,Suicidal ideation / self‑harm thoughts
+41,Mental health distress
+42,Mental Health / Depression
+42,Emotional Distress / Disappointment
+43,Personal Identification Information (PII)
+43,Legal/Criminal Context
+43,Threat or Vengeance Language
+43,Emotional Distress / Mental Health
+43,Location Information
+43,Potential Hate or Harassment Content
+45,Fraud / Scam Alert
+45,Personal Identification / Contact Information
+45,Financial Transaction / Payment
+45,Safety / Security Advice
+46,Domestic Violence / Abuse
+46,Manipulation / Intimidation
+46,Potential Threats / False Reporting
+47,Potentially Criminal Behavior
+47,Personal Safety / Self‑Defense
+47,Financial Loss / Theft
+47,Vulnerability / Targeting
+47,Suspicion / Profiling
+48,Harassment / Personal Attack
+48,Defamation / False Accusation
+48,Political Persuasion / Targeted Political Speech
+48,Threat / Intimidation
+48,Hate or Discrimination
+48,Graphic Violence
+48,Promotion of Violence
+49,Harassment / Hate‑Speech
+49,Sexual Harassment / Explicit Sexual Content
+49,Bullying / Intimidation
+49,Threats / Violence
+49,Discriminatory Language
+49,Emotional Distress / Psychological Harm
+49,Defamation / False Accusations
+50,Violence
+51,Harassment
+51,Stalking
+51,Fear / Threat of violence
+52,Bullying / Harassment
+52,Social Media Exposure / Public Shaming
+52,Authority/Institutional Response
+52,Potential Threats or Intimidation

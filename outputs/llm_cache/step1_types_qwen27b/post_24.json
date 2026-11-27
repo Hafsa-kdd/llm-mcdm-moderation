@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nDepression will tell you that you have no value,that you are a burden to others,and that no one would miss you if you weren't here. What depression doesn't tell you is that you are loved,you matter, you are enough,and your life is worth fighting for.",
+ "response": "Based on the content of the post, the primary type of sensitive content identified is:\n\n**Mental Health / Self-Harm Risk**\n\nSpecifically, the post references:\n*   **Depression**: Explicitly naming the mental health condition.\n*   **Suicidal Ideation / Self-Harm Themes**: Phrases such as \"no one would miss you if you weren't here\" and \"your life is worth fighting for\" are commonly associated with discussions of suicidal thoughts or the value of one's life in the context of severe mental distress.\n\nWhile the tone of the post is ultimately supportive and encouraging (aimed at countering negative thoughts), it touches on themes that are sensitive due to their association with self-harm and suicide. In content moderation contexts, this would typically be flagged under categories like **Self-Harm**, **Suicide**, or **Mental Health**.",
+ "thinking": null,
+ "seconds": 2.48
+}

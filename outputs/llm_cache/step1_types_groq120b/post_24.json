@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nDepression will tell you that you have no value,that you are a burden to others,and that no one would miss you if you weren't here. What depression doesn't tell you is that you are loved,you matter, you are enough,and your life is worth fighting for.",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **Mental‑health content – Depression**  \n2. **Suicidal ideation / self‑harm thoughts** (the post references feeling like a burden and being missed if not present)",
+ "thinking": "We need to list types of sensitive content. The post is about depression, self-harm encouragement? It's supportive, not self-harm. Might be mental health content. So type: \"mental health - depression\". Possibly \"self-harm ideation\"? It mentions suicide thoughts. So categories: \"Suicidal ideation\", \"Depression\".",
+ "seconds": 2.49
+}

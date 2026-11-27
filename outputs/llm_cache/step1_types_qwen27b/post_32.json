@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nPeople beware , my fb has been hacked don't except any friend request",
+ "response": "Based on the text provided, the post does not contain traditional sensitive content such as hate speech, violence, sexual content, or harassment.\n\nHowever, it does contain **misinformation or social engineering risk** related to **account security**. Specifically:\n\n*   **Account Compromise Alert**: The user claims their Facebook account has been hacked.\n*   **Potential Social Engineering**: The warning \"don't except [accept] any friend request\" could be part of a scam or phishing attempt if the account is indeed compromised, or it could be a legitimate warning from a user whose account was temporarily taken over.\n\nIn the context of content moderation, this would typically be classified under:\n*   **Spam or Deceptive Content** (if it's a scam)\n*   **Security/Account Integrity Issue** (if it's a genuine report of a hack)\n\nIt is **not** classified as sensitive in terms of harmful or offensive material, but rather as a **security-related alert**.",
+ "thinking": null,
+ "seconds": 0.64
+}

@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nFeel so disappointed with myself lately, I'm becoming the person I never wish \nto be, I'm stuck with being -miserable in life & i don't know how to get out from \nthe dark, I don't have the strength to fight for my silent battles & i feel like all my hopes are gone now..!!",
+ "response": "Based on the text provided, the post contains expressions of severe emotional distress and negative self-perception. Specifically, the phrases \"stuck with being miserable,\" \"don't know how to get out from the dark,\" and \"feel like all my hopes are gone\" indicate a state of hopelessness and despair. While there is no explicit mention of self-harm or suicide, the language used is consistent with **suicidal ideation** or **self-harm risk** in mental health safety contexts, as it reflects a loss of hope and an inability to cope.\n\nTherefore, the primary type of sensitive content identified is:\n\n*   **Suicidal Ideation / Self-Harm Risk** (due to expressions of hopelessness, despair, and feeling trapped in darkness)\n\nAdditionally, it may also be categorized under:\n*   **Mental Health Crisis** (general expression of severe emotional distress)\n\n**Note:** If this post were encountered in a real-world context, it would typically trigger a safety protocol offering resources for mental health support and crisis intervention.",
+ "thinking": null,
+ "seconds": 48.82
+}

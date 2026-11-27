@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBeware!! People will hate your kids out too! Especially if they know YOU",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Harassment / Hate Speech** – The message encourages or warns that people will “hate” the reader’s kids, implying hostility or aggression toward them.  \n2. **Bullying / Targeted Harassment** – The statement specifically targets a group (the reader’s children) and suggests they will be subjected to negative treatment.",
+ "thinking": "We need to list types of sensitive content. The post includes harassment, hate, possibly bullying. So categories: Hate speech, harassment, bullying.",
+ "seconds": 3.2
+}

@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMake all the mistakes in this life but falling in love with a Lawyer or Doctor is where you should draw the line.",
+ "response": "Based on the content of the post, here is an analysis of the sensitive elements:\n\n### 1. **Generalization/Stereotyping**\n   - The post makes a sweeping generalization about two specific professional groups (Lawyers and Doctors), implying that all individuals in these professions are unsuitable for romantic relationships.\n   - This promotes a negative stereotype based on occupation.\n\n### 2. **Discrimination/Bias**\n   - By singling out specific professions as inherently problematic for love, the post exhibits bias against those groups.\n   - It may contribute to or reinforce prejudiced views about people in legal and medical fields.\n\n### 3. **Harmful Social Norms**\n   - The statement encourages drawing a \"line\" based on profession, which can be seen as promoting discriminatory relationship criteria.\n   - It may discourage healthy social interactions or relationships based on unfounded assumptions.\n\n### Summary of Sensitive Content Types:\n- **Stereotyping**\n- **Discrimination/Bias**\n- **Harmful Generalizations**\n\n> **Note:** While the tone is colloquial and possibly intended as humor or personal opinion, it still falls under sensitive content categories due to its broad negative characterization of specific professional groups.",
+ "thinking": null,
+ "seconds": 11.66
+}

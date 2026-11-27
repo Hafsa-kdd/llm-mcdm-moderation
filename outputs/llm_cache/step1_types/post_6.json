@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nWearing sexual enticing clothes won't attract men towards you, it will only attract boys who are only interested in sleeping with you.\nTrue, genuine and godly men are never moved by ladies' sexuality but the destiny of GOD upon themselves to fulfill.\nIf you want to get married to a godly man whose interest is making Heaven, get genuinely born again which will as well translate in your kind and mode of dressing.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Sexual content** – references to sexual attire and sexual attraction.  \n2. **Harassment / Hate‑speech** – negative stereotyping of men (“boys who are only interested in sleeping with you”).  \n3. **Religious content** – references to God, godly men, and religious expectations.",
+ "thinking": "We need to extract types of sensitive content. Likely includes sexual content, harassment, hate? It's about sexual content, possibly harassment. Also religious content. So list: sexual content, harassment, religious content.",
+ "seconds": 3.17
+}

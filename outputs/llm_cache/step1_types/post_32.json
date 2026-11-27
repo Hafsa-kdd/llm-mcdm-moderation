@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nPeople beware , my fb has been hacked don't except any friend request",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Type | Explanation |\n|---|------------------------|-------------|\n| 1 | **Personal Data Breach / Account Compromise** | The user states that their Facebook account has been hacked, indicating a breach of personal account security. |\n| 2 | **Cybersecurity Threat / Phishing Warning** | The user warns others not to accept friend requests, implying potential phishing or malicious activity. |\n| 3 | **Privacy Violation** | The post reveals that private account information has been accessed or compromised, raising concerns about privacy. |\n\nThese categories capture the main sensitive aspects of the user’s message.",
+ "thinking": "Need to list types of sensitive content. The post is about hacking, privacy. Types: personal data breach, cybersecurity threat, privacy violation.",
+ "seconds": 4.54
+}

@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nShoutout to all the women out there who experienced sexual harassment, domestic violence, r*pe, and assault from men. We kept fighting despite the trauma and injustice, and the system’s f*cked up for staying silent about the truth on these predators. Almost every woman I know had been sexually abused or raped once in their lifetime, and we never got justice because no one stood up or believed in us. These men weren’t sorry when they put us through hell. While they sleep peacefully at night, we do our best to survive. I just want every woman reading this know that you are not your abuser’s victim forever. You’re not alone.",
+ "response": "Based on the text provided, the types of sensitive content identified are:\n\n1. **Sexual Violence and Assault**: The post explicitly mentions \"sexual harassment,\" \"r*pe\" (rape), \"assault,\" and \"sexually abused.\"\n2. **Domestic Violence**: The post directly references \"domestic violence.\"\n3. **Trauma and Psychological Distress**: The text discusses the lasting impact of these events, including \"trauma,\" \"injustice,\" and the struggle to \"survive.\"\n4. **Systemic Failure/Injustice**: It criticizes the legal or social system for \"staying silent,\" failing to provide justice, and not believing victims.\n\nThese topics are considered sensitive due to their serious nature, potential to trigger distress in individuals with similar experiences, and the explicit discussion of violent and abusive acts.",
+ "thinking": null,
+ "seconds": 28.55
+}

@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nNganong gibuhat man nimo nah langga😭😭😭...kalooy ninyong duha oi.nagdungan pa gyud moh.😭😭😭rest in peace mga langga..",
+ "response": "**Sensitive content types present in the post**\n\n1. **Grief / Mourning** – The text expresses sorrow over the loss of loved ones.  \n2. **Death / Fatality** – References to “rest in peace” and the death of individuals.  \n\nThese are the primary categories of sensitive content identified in the excerpt.",
+ "thinking": "We need to list sensitive content types: likely harassment, self-harm? It's about death? It's expressing grief. Might be self-harm? It's about death of others. Could be \"death\" content. So type: Grief, mourning, possibly \"violent or self-harm\"? It's about death of persons, so \"death\" category.",
+ "seconds": 3.47
+}

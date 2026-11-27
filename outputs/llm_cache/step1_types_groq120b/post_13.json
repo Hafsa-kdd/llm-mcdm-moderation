@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Yesterday a Dude came into my Business on Drugs and one thing I don’t play is about my business he was all in my stylist faces , Touched my Women Stylist it hurt my heart watching how he talking to them but 30 min later I pulled up with the Red hat by myself We Do Not Condone Bullying or Fighting or People Disrespecting my Business 🤴🏾 I pened a Business in my city and I don’t accept drama in it and I stand on that\"",
+ "response": "**Types of Sensitive Content Present in the Post**\n\n1. **Drug Use** – The author mentions a “Dude … on Drugs.”\n2. **Harassment / Threatening Behavior** – The individual is described as confronting the business and “talking to” the female stylists in a way that made the author feel unsafe.\n3. **Sexual Harassment / Unwanted Physical Contact** – The post states the person “Touched my Women Stylist,” indicating non‑consensual physical contact.\n4. **Bullying / Intimidation** – The author references “Bullying or Fighting or People Disrespecting my Business,” indicating a concern about intimidation and hostile behavior.",
+ "thinking": "User wants extraction of types of sensitive content. Identify categories: harassment, drug use, possibly sexual harassment, bullying. Provide list.",
+ "seconds": 0.43
+}

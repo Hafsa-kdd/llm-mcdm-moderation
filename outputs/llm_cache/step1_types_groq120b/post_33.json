@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nIt’s bad for anyone to run up a bill and not pay but it is even WORSE if you are a fellow seller! \nI have NEVER called anyone out on Facebook for not paying and picking up but I think I owe \nit to other sellers this time because I hear she is doing this to others as well. Heather Bailey \npurchased spots for raffles AND other items while Bray was in the hospital. \nShe owes $97 total for items she purchased over a two-day period. I never \nthought twice about her not paying and picking up the first week. We have now passed the\nTHIRD week and she is completely ghosting me. I know that she knows how it feels to be done this way and can’t believe she would treat others like this! \nI’m sure she will block me after this post so I am putting my last comment to her that I sent via Messenger in the comments. I sent it 5 hours ago and still have no response. Shame on her!",
+ "response": "**Sensitive‑content types present in the post**\n\n1. **Harassment / Personal Attack** – The author publicly calls out a specific individual by name and accuses her of wrongdoing.  \n2. **Defamation / Reputation‑harm** – The statements allege that the person is “ghosting,” “shameful,” and intentionally avoiding payment, which could damage her reputation.  \n3. **Doxxing / Private‑information disclosure** – The post reveals the individual’s full name (“Heather Bailey”) and details about her personal situation (e.g., “while Bray was in the hospital”), which are personal identifiers not publicly known.  \n4. **Financial dispute / Debt‑related conflict** – The content revolves around an unpaid $97 debt and the seller’s frustration over non‑payment.  \n\nThese categories capture the main forms of sensitive content contained in the excerpt.",
+ "thinking": "We need to list types of sensitive content. This post includes harassment, personal grievance, possibly defamation, doxxing? It mentions name. So categories: harassment, personal attack, defamation, doxxing (private info). Also maybe financial dispute. So answer list.",
+ "seconds": 0.77
+}

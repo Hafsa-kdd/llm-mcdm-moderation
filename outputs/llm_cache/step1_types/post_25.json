@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI've always said the psychological abuse of my past has damaged me in ways beyond repair! I still struggle after 5 and a half years. I may be free from his house.. But there is still an emotional hold he has on me. I beg to break free",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Mental/Emotional Health** – Discussion of psychological abuse, ongoing emotional trauma, and mental distress.  \n2. **Domestic/Relationship Abuse** – Reference to abuse by a partner or spouse.  \n3. **Personal Vulnerability** – Expression of personal struggle, feelings of being trapped, and a plea for help.",
+ "thinking": "Need to list types of sensitive content.",
+ "seconds": 2.62
+}

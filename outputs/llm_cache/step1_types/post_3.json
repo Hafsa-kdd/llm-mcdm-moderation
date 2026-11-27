@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHello everyone! I wanted to trace the owner of the dummy accounts and pages that kept on harrassing me. I just usually shrugg this off but the stalking is getting a lot worst. Can anyone help me with this, please? I don’t really have enough knowledge about this stuffs. I just want to trace the owner and make this cyber harassment stop. I already contacted the anti-cybercrime department of the police but they haven’t replied yet.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Cyber Harassment / Stalking** – The user reports being harassed and stalked online.  \n2. **Threat of Self‑Harm / Urgent Help Request** – The user is seeking immediate assistance to stop the harassment, indicating a potential crisis situation.  \n3. **Legal/Police Interaction** – Mention of contacting law enforcement (anti‑cybercrime department) and awaiting a response.  \n\nThese categories reflect the user’s experience of online harassment and their urgent need for help.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 3.22
+}

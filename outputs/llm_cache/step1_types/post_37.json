@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSadly but predictably, this interview just confirms that those calling for hate speech laws (eg the Greens) only mean it to apply to those they disagree with.",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Political content** – The post discusses and critiques political positions (e.g., hate‑speech laws and the stance of the Greens).  \n2. **Potentially harassing or antagonistic language** – The tone is confrontational and dismissive toward a political group, which could be perceived as harassing or antagonistic toward that group.  \n\nNo other categories (e.g., hate speech, extremist content, or personal data) are present in this excerpt.",
+ "thinking": "We need to identify types of sensitive content. Likely hate speech, political content, possibly harassment. The post criticizes hate speech laws. It's political. So categories: political content, hate speech (though it's criticizing). Also possibly harassment? It's not targeting a group. So just political.",
+ "seconds": 4.58
+}

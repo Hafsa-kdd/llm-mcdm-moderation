@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHe is so abusive yet she is at the door pretending to be only the phone, \nlying and trying to intimidate him in to thinking she called the cops all so she could beg to talk to him. Interesting",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Domestic Abuse / Intimate Partner Violence**: The text explicitly describes one party as \"abusive\" and depicts a dynamic involving intimidation and control within a relationship.\n2. **Intimidation and Coercion**: The post mentions \"trying to intimidate him\" and using deception (\"pretending to be only the phone,\" \"lying\") to manipulate the other person’s behavior.\n3. **Deception and Manipulation**: The description of lying and feigning a police call to force a conversation highlights manipulative tactics.\n4. **Potential Threat of Harm (Implied)**: While not a direct threat, the context of abuse and intimidation creates a scenario associated with potential physical or psychological harm.\n\n**Note**: This content does not appear to contain hate speech, explicit sexual content, or self-harm references, but it does depict harmful interpersonal dynamics that may be distressing to readers.",
+ "thinking": null,
+ "seconds": 17.51
+}

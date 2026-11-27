@@ -1,0 +1,2 @@
+What weight we must assign to the three characteristics of {cluster_name}. Total weights of the three characteristics should be equal to 1?
+{characteristics}

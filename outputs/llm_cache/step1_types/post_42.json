@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nis sick and ill .., and a bit depressed and disappointed for some people \nwho is not true to their words .., i was just trying to help but seems they are taking advantage of it ..,",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Mental Health / Depression** – The user explicitly mentions feeling “depressed.”  \n2. **Emotional Distress / Disappointment** – The user expresses disappointment and frustration with others.",
+ "thinking": "We need to extract types of sensitive content. The post includes depression, disappointment, possibly mental health. So categories: mental health, depression, possibly self-harm? No. So answer: mental health / depression.",
+ "seconds": 2.91
+}

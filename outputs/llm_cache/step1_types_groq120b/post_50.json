@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAng nagpatay sa akuang manghud maayo dili mo pakatulgon! wala siguro moi pamilya",
+ "response": "**Sensitive content types present in the post:**\n\n- **Harassment / Threats of Violence** – The message contains a direct threat (“Ang nagpatay sa akuang manghud maayo dili mo pakatulgon!”) aimed at someone who is accused of killing the speaker’s sibling. This constitutes violent intimidation and harassment.",
+ "thinking": "We need to list sensitive content types: hate, harassment, self-harm, etc. The post is in Filipino, threatening violence. It's harassment/violent threat. Also possibly self-harm? No. So output list.",
+ "seconds": 3.37
+}

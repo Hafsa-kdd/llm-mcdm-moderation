@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBeware of this cash app name this is the person that got my other page\nhacked an going around asking people for money please do not send \nno money to that cash app I do not need anything from anyone if I\never did I have family I would NEVER COME TO FACEBOOK please report that page thanks",
+ "response": "**Sensitive content types present in the post**\n\n1. **Scam / Financial fraud warning** – The message alerts readers about a fraudulent cash‑app account that is attempting to solicit money.  \n2. **Potential harassment / defamation** – It names a specific (though not fully disclosed) account as a “hacker” and asks others to report it, which could be considered targeted harassment or defamation if the claim is inaccurate.  ",
+ "thinking": "User wants extraction of types of sensitive content. The post includes harassment? It's warning about scam, no hate. Sensitive content types: personal info? It mentions cash app name? Not given. It's about scam warning. Could be \"harassment\" or \"scam\"? Types: \"fraud/scam\" maybe. Also \"request for money\" is disallowed content? It's a warning, not solicitation. So types: \"Scam/financial fraud\". Also maybe \"personal threat\"? No. So answer list.",
+ "seconds": 2.67
+}

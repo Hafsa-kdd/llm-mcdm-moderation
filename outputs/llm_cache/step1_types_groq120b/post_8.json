@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nfuck nudes. send me a pic of you smiling with no clothes on",
+ "response": "**Types of sensitive content present in the post**\n\n1. **Sexual content / Nudity** – The request explicitly asks for a picture of someone “with no clothes on,” which is a request for nude or partially nude imagery.  \n2. **Profanity / Hate language** – The post contains the profanity “fuck,” which is considered vulgar language.  \n\nThese are the two primary categories of sensitive material identified in the excerpt.",
+ "thinking": "User wants extraction of types of sensitive content. It's disallowed? It's about sexual content. We can comply by listing categories: sexual content, nudity, profanity. Provide answer.",
+ "seconds": 0.51
+}

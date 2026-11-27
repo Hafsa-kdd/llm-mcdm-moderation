@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Thai Actor Toy Thanapat was arrested today August 6 at 1:30 am after he allegedly murdered his partner. After having a fight, he allegedly stabbed his partner in chest 20 times which resulted to death. He is now under the custody of Thai Police for further investigations. He is one of the cast in the hit Thai BL Series WhyRU The Series.\"",
+ "response": "**Types of Sensitive Content Identified**\n\n1. **Violent Crime** – Description of a stabbing incident (multiple stab wounds).  \n2. **Murder/Homicide** – Alleged killing of a partner resulting in death.  \n3. **Death** – Mention of the victim’s death.  \n4. **Law Enforcement/Arrest** – Reference to the suspect’s arrest and custody by police.  \n\nThese categories fall under the “Violence & Physical Harm” and “Crime” content types.",
+ "thinking": "We need to list types of sensitive content: violence, crime, death, etc.",
+ "seconds": 4.49
+}

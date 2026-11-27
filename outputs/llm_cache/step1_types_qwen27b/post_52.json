@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nNow that I’ve stood up fighting for my daughter against her 12 bullies now I’m he local sheriff is going around asking if people think I’m a fit mom. Because I didn’t do what they wanted done I didn’t just ignore the bullying and I didn’t stop sharing on social media. And when I contacted a different sheriff last night he says there’s nothing he can do. The bullies keep bringing more to the group because these kids think they are cool.",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Bullying and Harassment**: The post explicitly describes a situation involving \"12 bullies\" targeting a child, which falls under the category of bullying, harassment, or targeted abuse.\n2. **Child Safety and Welfare**: The content involves a minor (the daughter) being subjected to bullying and raises concerns about the child’s safety and the adequacy of protective measures by local authorities.\n3. **Conflict with Law Enforcement/Authority**: The post expresses dissatisfaction and conflict with local law enforcement (the sheriff), alleging inaction or inappropriate scrutiny of the parent, which can be sensitive in the context of public trust in institutions.\n4. **Social Media Amplification of Conflict**: The mention of \"sharing on social media\" as a factor in the conflict highlights the intersection of online behavior and real-world consequences, which can be sensitive in discussions about digital conduct and its impact on legal or social standing.\n\nThese elements collectively make the post sensitive due to its focus on a vulnerable minor, allegations of institutional failure, and ongoing interpersonal conflict.",
+ "thinking": null,
+ "seconds": 5.59
+}

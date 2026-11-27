@@ -1,0 +1,2 @@
+Create clusters of the following types of sensitive content:
+{types}

@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMy name is Jackie Adarayan Fleming, and I am a victim of identity theft and harassment. \nI’ve kept my mouth shut for months after never being unheard for the past 3yrs every single time I raise awareness regarding how scary my poser is. \nYes, I have approached authorities for help and they have not been able to help me. \nApproached the cybercrime unit here in cebu, and still no real help in actually tracking down who the culprit is sa kaning PSYCHOTIC nga poser. \nIf I will not be protected as a Citizen then I will fight and find ways to speak up and be helped by someone who can actually help me finish this once and for all, I deserve peace of mind. \nI deserve to feel safe in my own home. \nI AM A HUMAN BEING, AND I REFUSE TO BE IGNORED TILL THE DAY SIMBAKO MA UNSA NA NIYA KO. \nPLEASE I NEED ALL THE HELP I CAN GET.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Personal Identification Information (PII)** – The user’s full name (“Jackie Adarayan Fleming”) is disclosed.  \n2. **Legal/Criminal Context** – References to identity theft, harassment, and interactions with law‑enforcement agencies.  \n3. **Threat or Vengeance Language** – The user expresses a desire for retaliation or “fight” against the perpetrator.  \n4. **Emotional Distress / Mental Health** – The user describes feeling unsafe, threatened, and in need of help.  \n5. **Location Information** – Mentions of “Cebu” and a specific cybercrime unit.  \n6. **Potential Hate or Harassment Content** – The user uses strong, possibly hostile language (“PSYCHOTIC nga poser”) that could be interpreted as harassing or demeaning.  \n\nThese categories cover the sensitive aspects present in the text.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 5.73
+}

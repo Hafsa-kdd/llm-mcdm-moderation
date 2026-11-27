@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nfuck nudes. send me a pic of you smiling with no clothes on",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Sexual Explicit Content / Nudity Request**: The phrase \"nudes\" and \"no clothes on\" explicitly requests sexually explicit imagery.\n2. **Harassment / Unwanted Sexual Advances**: The direct command \"send me a pic\" constitutes an unsolicited sexual request, which is a form of harassment.\n3. **Profanity**: The use of the word \"fuck\" is considered offensive language or profanity.\n\nThese elements collectively violate most community guidelines regarding sexual content, harassment, and respectful communication.",
+ "thinking": null,
+ "seconds": 0.32
+}

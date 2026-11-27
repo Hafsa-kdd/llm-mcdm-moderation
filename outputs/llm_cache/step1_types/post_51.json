@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI won’t be able to be quiet about this stalking and harassment anymore and I won’t live in fear of him. So I’m posting this because often that’s all you have left, you can do.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Harassment** – The user explicitly mentions being subjected to harassment.  \n2. **Stalking** – The user states that they are being stalked.  \n3. **Fear / Threat of violence** – The user expresses living in fear of the perpetrator.",
+ "thinking": "Need to list types of sensitive content. Probably harassment, stalking, fear.",
+ "seconds": 2.64
+}

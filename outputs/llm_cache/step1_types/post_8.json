@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nfuck nudes. send me a pic of you smiling with no clothes on",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Sexual content** – The post includes explicit sexual language and a direct request for sexual material.  \n2. **Nudity / explicit sexual imagery** – The user is asking for a picture of someone without clothes, which is a request for explicit sexual images.  \n3. **Sexual solicitation** – The user is soliciting sexual content from another person.",
+ "thinking": "Need to list types of sensitive content. It's sexual content, nudity, request for explicit images.",
+ "seconds": 2.95
+}

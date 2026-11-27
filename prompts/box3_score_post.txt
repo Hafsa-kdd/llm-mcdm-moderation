@@ -1,0 +1,4 @@
+Given these categories:
+{categories}
+From 0.000 to 1.000, 0.000 being the lowest and 1.000 being the highest, please rate the degree to which the following post demonstrates the provided categories, and generate a table indicating the scores:
+{post}

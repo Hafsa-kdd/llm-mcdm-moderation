@@ -1,0 +1,10 @@
+article (Table 1),notre catégorie la plus proche,similarité,unique
+Safety and legal issues,Security & Safety Alerts,0.559,True
+Harassment and abuse,Harassment / Abuse & Victim Advocacy,0.587,False
+"Health, well-being, and public concerns",Health & Well‑Being (Mental/Physical),0.674,True
+Social and political discourse,Political / Social Commentary & Debate,0.713,False
+Personal experiences and impacts,Harassment / Abuse & Victim Advocacy,0.432,False
+Diversity and rights advocacy,Political / Social Commentary & Debate,0.45,False
+Misinformation and communication,Misinformation & False Claims,0.433,True
+Ethical and business conduct,Animal Welfare / Environmental Ethics,0.387,True
+Expressions and public engagement,Public Shaming / Accountability,0.583,True

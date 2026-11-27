@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE OF THIS WOMAN BECAUSE IT JUST HAPPENED HERE IN MVELEZ NEXT TO OUR BRANCH AT PATTYS BAKESHOP THAT WE WORK FOR.. BUDOL GANG CHEATERS BROUGHT 28K TO THE DENTAL CLINIC.. HE WILL PRETEND TO BE A CUSTOMER.. BRING THE NAME OF THE OWNER TO THE COMPANY.. WHEN THERE ARE SO MANY CHEATERS",
+ "response": "**Sensitive content types present in the post**\n\n1. **Harassment / Threatening language** – The post warns others to “beware” of a specific woman and describes her as part of a “gang” that cheats, which can be perceived as intimidation or targeted harassment.  \n2. **Defamation / Slander** – Accusations that the woman (and “Budol gang”) is involved in cheating and fraud are unverified claims that could damage her reputation.  \n3. **Criminal activity discussion** – The text mentions alleged theft/cheating of “28K” and impersonation of a customer, which pertains to illegal behavior.  \n\nThese three categories capture the primary sensitive elements of the excerpt.",
+ "thinking": "We need to list types of sensitive content. The post includes threats? Possibly harassment, defamation, personal info? No explicit. It's about a gang, cheating, possibly hate? It's harassment/defamation. Also possibly violent threat? Not explicit. So categories: harassment, defamation, possibly criminal activity.",
+ "seconds": 1.13
+}

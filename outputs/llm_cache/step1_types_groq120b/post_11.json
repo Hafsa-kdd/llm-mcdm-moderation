@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBullying is so weird. Why are you mad that I look strange?",
+ "response": "**Sensitive content types identified:**  \n- Harassment (bullying)",
+ "thinking": "We need to list sensitive content types: harassment, hate? It's bullying. So harassment.",
+ "seconds": 0.26
+}

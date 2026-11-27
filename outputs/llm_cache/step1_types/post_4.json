@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\njust watch p**n at this point!!",
+ "response": "**Sensitive content type(s) identified:**\n\n- **Sexual / Pornographic content** (explicit reference to porn)",
+ "thinking": "We need to extract types of sensitive content. The post: \"just watch p**n at this point!!\" It's about porn. So type: sexual content, pornographic.",
+ "seconds": 1.87
+}

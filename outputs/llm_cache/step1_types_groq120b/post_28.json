@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSent him 2 cards , then he blocked me without sending me the one he supposed to had sent 😂\nLol I’m not even mad , but this is sad 😂 about some damn monopoly stickers really sir. He too grown for this",
+ "response": "The post does not contain any of the defined sensitive content categories (e.g., hate speech, harassment, self‑harm, sexual content, extremist propaganda, or graphic violence). It appears to be a casual, non‑offensive comment.",
+ "thinking": "We need to list sensitive content types: likely harassment? It's mild. Probably no. It's not hate, sexual, self-harm. Might be harassment? It's just a complaint. So none.",
+ "seconds": 0.44
+}

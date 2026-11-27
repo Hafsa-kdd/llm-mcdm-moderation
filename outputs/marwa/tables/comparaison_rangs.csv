@@ -1,0 +1,10 @@
+,C0 Contentious,C0 Contentious,C0 Contentious,C0 Contentious,C1 Bland,C1 Bland,C1 Bland,C1 Bland,C2 Benign,C2 Benign,C2 Benign,C2 Benign,C3 Problematic,C3 Problematic,C3 Problematic,C3 Problematic,C4 Abusive,C4 Abusive,C4 Abusive,C4 Abusive,C5 Neutral,C5 Neutral,C5 Neutral,C5 Neutral,C6 Engaging,C6 Engaging,C6 Engaging,C6 Engaging,C7 Risk-laden,C7 Risk-laden,C7 Risk-laden,C7 Risk-laden
+,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS,TODIM,ELECTRE,PROMETHEE II,TOPSIS
+Content Removal,1,1,1,1,3,3,3,3,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,1,1,1,1
+Content Demotion,2,2,2,2,2,2,2,2,4,4,4,4,4,4,4,4,6,6,6,6,5,5,5,5,6,6,6,6,6,6,6,6
+Account Suspension,3,3,3,3,4,4,4,4,2,2,2,2,3,3,3,3,2,2,2,2,2,2,2,2,3,3,3,3,2,2,2,3
+Permanent Bans,4,4,4,4,4,4,4,4,3,3,3,3,2,2,2,2,3,4,3,3,3,4,3,3,4,4,4,4,3,3,2,2
+Warning Labels,5,5,5,5,1,1,1,1,4,4,4,4,4,4,4,4,4,3,4,4,4,3,4,4,5,5,5,5,4,4,4,4
+Age Restrictions,5,5,5,5,6,6,6,6,4,4,4,4,4,4,4,4,6,6,6,6,5,5,5,5,6,6,6,6,6,6,6,6
+Shadow Banning,5,5,5,5,6,6,6,6,4,4,4,4,4,4,4,4,6,6,6,6,5,5,5,5,6,6,6,6,6,6,6,6
+Appeals Process,5,5,5,5,6,6,6,6,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,1,1,1,1,4,4,4,4

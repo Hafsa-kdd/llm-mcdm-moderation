@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSCAMMER ALERT! \nBeware of this man. He approached me for the second time, today. He had the same spiel about 2 months ago. He roams around the cebu uptown area and approaches cars asking for money in tears and anxiety saying his child is in Sotto with leukemia, is dying, and they lack money for the blood test results to be released. The 1st time he approached me, i was on my way out from doing my groceries in fooda mango. I was really willing to help but when i asked for details and a copy of the billing statement, he walked away and in less than a minute, his tears dried up and his expression turned 360 degrees around. Unbelievable. This afternoon in the middle of his rehearsed speech i said--- you've already approached me before. Implying i knew it was all a scam. When he saw me taking his photo with my phone, he hit my car door with the wooden box he was carrying. Such an ass. When i said I was going to call the police, he hurriedly ran to catch a jeepney. I can just imagine the karma of using your child, faking an illness just to solicit money. Smh. \nPls share his photo. Let us all be vigilant.",
+ "response": "**Types of sensitive content present in the post:**\n\n1. **Fraud / Scam Claims** – Accusations that the individual is a scammer soliciting money under false pretenses.  \n2. **Emotional Manipulation / Exploitation** – Reference to the alleged use of a child’s illness (leukemia) to manipulate emotions.  \n3. **Violence / Physical Threat** – Mention of the individual hitting the car door with a wooden box.  \n4. **Public Shaming / Call to Action** – Request to share the photo and spread awareness, effectively targeting the individual for public condemnation.  \n5. **Potential Defamation** – The post contains unverified allegations that could harm the reputation of the person being accused.",
+ "thinking": "Need to list types of sensitive content.",
+ "seconds": 4.64
+}

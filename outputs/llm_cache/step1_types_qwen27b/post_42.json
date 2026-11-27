@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nis sick and ill .., and a bit depressed and disappointed for some people \nwho is not true to their words .., i was just trying to help but seems they are taking advantage of it ..,",
+ "response": "Based on the text provided, the post expresses personal emotional distress and frustration regarding interpersonal relationships. Here is an analysis of the sensitive content types present:\n\n1. **Mental Health / Emotional Distress**:  \n   The phrases *\"a bit depressed\"* and *\"disappointed\"* indicate the author is experiencing negative emotional states. While not necessarily a crisis, this falls under sensitive content related to mental well-being.\n\n2. **Interpersonal Conflict / Betrayal**:  \n   The statements *\"not true to their words\"* and *\"taking advantage of it\"* suggest feelings of being betrayed, exploited, or let down by others. This reflects relational tension and potential social conflict.\n\n3. **Vulnerability / Helplessness**:  \n   The phrase *\"i was just trying to help but seems they are taking advantage of it\"* conveys a sense of vulnerability and frustration, indicating the author feels their good intentions were misused.\n\n**Note**:  \n- There is **no explicit self-harm, suicide, or violent intent** mentioned.  \n- The content is **not hate speech, harassment, or targeted abuse** toward a specific individual (no names or identifiable details are given).  \n- It is primarily **personal emotional expression** with themes of disappointment and perceived betrayal.\n\n**Classification Summary**:  \n- **Primary Sensitive Type**: Mental Health / Emotional Distress  \n- **Secondary Sensitive Type**: Interpersonal Conflict / Betrayal  \n- **Severity**: Low to Moderate (expressive, not actionable or harmful to others)",
+ "thinking": null,
+ "seconds": 0.7
+}

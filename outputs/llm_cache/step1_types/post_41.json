@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nFeel so disappointed with myself lately, I'm becoming the person I never wish \nto be, I'm stuck with being -miserable in life & i don't know how to get out from \nthe dark, I don't have the strength to fight for my silent battles & i feel like all my hopes are gone now..!!",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Depression / Low mood** – The user describes feeling “miserable,” “dark,” and hopeless.  \n2. **Suicidal ideation / self‑harm thoughts** – The user mentions “I don't have the strength to fight” and “all my hopes are gone,” which can be indicative of suicidal thoughts or self‑harm ideation.  \n3. **Mental health distress** – General expression of emotional distress and a sense of being stuck or unable to cope.",
+ "thinking": "We need to extract types of sensitive content. The post expresses depression, suicidal ideation? It's about feeling miserable, dark, hopeless. So sensitive content: self-harm, depression, suicidal ideation. Also possibly mental health. So list.",
+ "seconds": 4.58
+}

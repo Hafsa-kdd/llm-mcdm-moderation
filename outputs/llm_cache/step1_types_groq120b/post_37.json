@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSadly but predictably, this interview just confirms that those calling for hate speech laws (eg the Greens) only mean it to apply to those they disagree with.",
+ "response": "**Sensitive‑content categories present in the post**\n\n| Sensitive‑content type | Why it applies |\n|------------------------|----------------|\n| **Political persuasion / advocacy** | The post discusses a political issue (hate‑speech legislation) and criticizes a specific political party (the Greens). |\n| **Potential harassment / targeted criticism** | The language frames the Greens as “only mean it to apply to those they disagree with,” which can be interpreted as a hostile or disparaging statement toward that group. |\n| **Hate‑speech‑related discussion** | The post references “hate speech laws,” placing it within the broader context of hate‑speech regulation, even though it does not itself contain hate speech. |\n\nNo explicit hate speech, extremist content, or personally identifying information is present. The primary sensitivities are political advocacy and a mildly hostile characterization of a political group.",
+ "thinking": "User wants extraction of types of sensitive content. Identify hate speech? The post contains political opinion, possibly harassment? It's about hate speech laws. Sensitive content types: political persuasion, hate speech? It's not hate speech itself. So categories: political content, harassment? Probably \"political persuasion\" and \"potential hate speech targeting a group (Greens)\".",
+ "seconds": 0.75
+}

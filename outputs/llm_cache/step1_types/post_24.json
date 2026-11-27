@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nDepression will tell you that you have no value,that you are a burden to others,and that no one would miss you if you weren't here. What depression doesn't tell you is that you are loved,you matter, you are enough,and your life is worth fighting for.",
+ "response": "**Types of sensitive content present in the post:**\n\n1. **Mental Health / Depression** – The text discusses depressive thoughts and feelings.  \n2. **Self‑esteem / Self‑worth** – It addresses negative self‑perception and attempts to counteract it.  \n3. **Emotional distress / Negative self‑talk** – The language reflects internal emotional pain.  \n\nThese categories are commonly flagged as sensitive content in moderation systems.",
+ "thinking": "Need list of sensitive content types. Probably mental health, self-harm, depression.",
+ "seconds": 3.1
+}

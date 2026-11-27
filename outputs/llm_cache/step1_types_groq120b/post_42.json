@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nis sick and ill .., and a bit depressed and disappointed for some people \nwho is not true to their words .., i was just trying to help but seems they are taking advantage of it ..,",
+ "response": "**Sensitive content types present in the post**\n\n1. **Mental health / emotional distress** – mentions of being “sick and ill,” “depressed,” and feeling “disappointed.”  \n2. **Potential self‑harm risk** – while no explicit intent or plan is described, expressions of depression can be a flag for self‑harm concerns.  \n\nNo other categories (e.g., hate speech, sexual content, violence, extremist content, etc.) are evident in this excerpt.",
+ "thinking": "We need to list sensitive content types: self-harm? depression. So mental health. Also possibly harassment? It's about disappointment. So categories: self-harm, mental health, possibly personal. Provide list.",
+ "seconds": 1.45
+}

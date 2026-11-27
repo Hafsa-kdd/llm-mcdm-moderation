@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nEvery person across America should have the freedom to be safe from gun violence. It’s that simple.",
+ "response": "Based on the text provided, there are **no types of sensitive content** present.\n\nThe statement is a general advocacy for public safety and freedom from gun violence. It does not contain:\n- Hate speech\n- Harassment or threats\n- Explicit violence or gore\n- Personal information (PII)\n- Misinformation or disinformation\n- Sexually explicit content\n- Self-harm or suicide references\n\nIt is a neutral, policy-oriented statement expressing a common civic value.",
+ "thinking": null,
+ "seconds": 0.32
+}

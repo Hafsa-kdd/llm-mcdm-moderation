@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nFeel so disappointed with myself lately, I'm becoming the person I never wish \nto be, I'm stuck with being -miserable in life & i don't know how to get out from \nthe dark, I don't have the strength to fight for my silent battles & i feel like all my hopes are gone now..!!",
+ "response": "**Sensitive content types present in the post:**\n- Self‑harm / suicidal ideation (expressions of deep despair, feeling hopeless, and inability to fight personal battles)  \n- Mental health concerns (depression, severe sadness, feeling “miserable” and “stuck in the dark”)",
+ "thinking": "We need to list sensitive content types: self-harm, depression.",
+ "seconds": 3.44
+}

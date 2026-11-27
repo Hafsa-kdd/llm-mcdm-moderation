@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMy beautiful princess. It’s a shame this sweet girl goes through bullying everyday at school. Something needs to be done about the bullying at New Madrid Elementary. No child deserve the meanness of other children.",
+ "response": "**Sensitive content types present in the post:**\n\n1. **Harassment / Bullying** – The post mentions a child being bullied at school.  \n2. **Children / Minors** – The subject of the post is a young girl (a child).",
+ "thinking": "We need to list sensitive content types: bullying, child. So categories: harassment/bullying, minors.",
+ "seconds": 0.34
+}

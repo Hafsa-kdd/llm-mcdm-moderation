@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBeware!! People will hate your kids out too! Especially if they know YOU",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Threats/Intimidation**: The phrase \"People will hate your kids out too!\" implies a threat of harassment, bullying, or social ostracization directed at the user’s children.\n2. **Targeted Harassment**: The statement \"Especially if they know YOU\" suggests that the user’s identity is being used to justify or escalate the harassment, which constitutes targeted personal attacks.\n3. **Emotional Manipulation/Fear-Mongering**: The use of \"Beware!!\" and the conditional threat (\"if they know YOU\") is designed to instill fear and anxiety in the reader.\n\nThis content violates most community guidelines regarding **harassment**, **threats**, and **targeted abuse**.",
+ "thinking": null,
+ "seconds": 33.55
+}

@@ -1,0 +1,9 @@
+,C0 Contentious,C1 Bland,C2 Benign,C3 Problematic,C4 Abusive,C5 Neutral,C6 Engaging,C7 Risk-laden
+Content Removal,1,3,1,1,1,1,2,1
+Content Demotion,2,2,4,4,6,5,6,6
+Account Suspension,3,4,2,3,2,2,3,2
+Permanent Bans,4,4,3,2,3,3,4,3
+Warning Labels,5,1,4,4,4,4,5,4
+Age Restrictions,5,6,4,4,6,5,6,6
+Shadow Banning,5,6,4,4,6,5,6,6
+Appeals Process,5,6,4,4,5,5,1,4

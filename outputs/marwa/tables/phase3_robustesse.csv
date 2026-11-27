@@ -1,0 +1,9 @@
+cluster,paires avec arbitrage (/28),critères non nuls (/3),"rang inchangé, poids proches (%)","rang inchangé, poids au hasard (%)",1re place la plus fréquente
+C0 Contentious,0,3,100,100,Content Removal (100%)
+C1 Bland,0,1,100,100,Warning Labels (100%)
+C2 Benign,0,3,100,100,Content Removal (100%)
+C3 Problematic,0,2,100,100,Content Removal (100%)
+C4 Abusive,6,3,100,97,Content Removal (99%)
+C5 Neutral,3,2,100,92,Content Removal (99%)
+C6 Engaging,0,1,100,100,Appeals Process (100%)
+C7 Risk-laden,5,3,100,82,Content Removal (100%)

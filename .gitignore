@@ -1,0 +1,34 @@
+# --- Secrets : ne JAMAIS les envoyer sur GitHub ---
+.env
+.streamlit/secrets.toml
+*.key
+
+# --- Fichiers générés par Python / Jupyter / pytest ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Systèmes d'exploitation et éditeurs ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Fichiers auxiliaires LaTeX (si le rapport est compilé dans report/) ---
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Le cache du LLM (outputs/llm_cache/) est VOLONTAIREMENT conservé :
+# il permet de relancer les notebooks sans rappeler le LLM (voir l'annexe C du rapport).
+# Les réponses obtenues par l'application en ligne (dossiers app_*) ne sont pas utiles au dépôt.
+outputs/llm_cache/app_*/

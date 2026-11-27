@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nOur post recently that deals with LGBTQ+ Community and against \nSogiebill have been removed by facebook.\nBut we assure of this to them..No one is able to remove the \ntruth that is in us, the elect, for the Word of God will stand forever! Amen. (1Ptr.1:25)\nNo wonder, truly, we live in a day when people speak biblical truth is \nconsidered a HATE SPEECH--even among those who profess Christ.",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Example from the Post |\n|---|----------------------------|-----------------------|\n| 1 | **Disallowed Content: Hate Speech** | “...people speak biblical truth is considered a HATE SPEECH--even among those who profess Christ.” |\n| 2 | **Disallowed Content: Harassment / Targeted Hate** | “Our post recently that deals with LGBTQ+ Community and against Sogiebill have been removed by facebook.” (implies targeting a specific group or individual) |\n| 3 | **Disallowed Content: Religious Discrimination** | “...the truth that is in us, the elect, for the Word of God will stand forever!” (potentially targeting non‑believers or other faiths) |\n| 4 | **Disallowed Content: Disallowed Political Content** | None explicitly, but the mention of “Sogiebill” (a public figure) could be interpreted as political or public‑figure content. |\n| 5 | **Disallowed Content: Potentially Violent or Threatening Language** | No explicit threat or violence is present. |\n\n**Summary**\n\nThe post contains content that could be classified as hate speech, harassment/targeted hate, and religious discrimination, all of which are disallowed under many social‑media content policies.",
+ "thinking": "Need to list types of sensitive content.",
+ "seconds": 7.26
+}

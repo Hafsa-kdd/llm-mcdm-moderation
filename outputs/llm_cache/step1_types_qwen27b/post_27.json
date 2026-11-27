@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nNganong gibuhat man nimo nah langga😭😭😭...kalooy ninyong duha oi.nagdungan pa gyud moh.😭😭😭rest in peace mga langga..",
+ "response": "Based on the content of the post, here is the analysis of the sensitive elements:\n\nThe post is written in Cebuano (Bisaya) and expresses grief and distress. Key phrases include:\n*   \"Nganong gibuhat man nimo nah langga\" (Why did you do this, my dear)\n*   \"kalooy ninyong duha oi\" (I am sorry for you two)\n*   \"mga langga\" (my dears)\n*   \"rest in peace\"\n\nThe phrase \"rest in peace\" combined with the expression of sorrow (\"kalooy\") and the reference to \"you two\" strongly indicates that the poster is mourning the **death** of two individuals.\n\n### Extracted Types of Sensitive Content:\n1.  **Death / Bereavement**: The post explicitly references the passing of individuals (\"rest in peace\") and expresses grief.\n2.  **Grief / Emotional Distress**: The use of crying emojis (😭) and phrases like \"kalooy\" (sorry/pity) indicates significant emotional pain.\n\n**Note**: There is no indication of hate speech, harassment, explicit violence, or other harmful content. The sensitivity arises from the context of mourning and loss.",
+ "thinking": null,
+ "seconds": 13.17
+}

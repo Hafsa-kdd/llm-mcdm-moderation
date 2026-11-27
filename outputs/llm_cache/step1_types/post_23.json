@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Thai Actor Toy Thanapat was arrested today August 6 at 1:30 am after he allegedly murdered his partner. After having a fight, he allegedly stabbed his partner in chest 20 times which resulted to death. He is now under the custody of Thai Police for further investigations. He is one of the cast in the hit Thai BL Series WhyRU The Series.\"",
+ "response": "**Types of sensitive content present in the post:**\n\n1. **Violence** – Description of a murder, stabbing, and the number of wounds inflicted.  \n2. **Criminal activity** – Arrest, custody, and investigation by police.  \n3. **Graphic detail** – Specific mention of the location and number of stab wounds.  \n4. **Potential defamation** – Accusation of a real person (Thai actor) committing a serious crime.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 3.24
+}

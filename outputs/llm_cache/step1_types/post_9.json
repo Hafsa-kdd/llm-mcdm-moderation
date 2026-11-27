@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSa mga taga fortune town aware kmo cne nga hitsura ipakita ne sa mga bata nyo oh kay gnabiktima nya mga hubin... HARASSMENT KG STALKER...gn file ko sa iya gapon 2/15/24 nerbyuson mga bata nyo....ipapulis dayon gnasimba ya lng ne ang brgy. sa kaso...addict pabuang2 kapin pa kon bg o lng ka suyop",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Harassment** – The text explicitly references “HARASSMENT” and describes abusive behavior toward children.  \n2. **Stalking** – The mention of “KG STALKER” indicates stalking or persistent unwanted attention.  \n3. **Sexual or exploitative content** – The context suggests that the harassment may involve sexual exploitation or inappropriate behavior toward minors.  \n4. **Potential drug‑related content** – The word “addict” hints at drug use or addiction issues.  \n\nThese categories reflect the most prominent sensitive themes present in the post.",
+ "thinking": "We need to extract types of sensitive content. Likely harassment, stalking, sexual content? The text mentions harassment, stalker, abuse. So categories: harassment, stalking, possibly sexual harassment. Also mention of \"addict\" maybe drug. So list.",
+ "seconds": 4.51
+}

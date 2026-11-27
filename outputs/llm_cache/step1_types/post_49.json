@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAyaw apila akoang mama Sa imuha ka ngil ad ug batasan, nag hilom nako ayaw sige panghimantay saaakoa. Wakoy labot ana mga tao nga hilabtanon saakoa kay wako mag hasol nila, ug maglisod ko wasab ko naghasol nila. Ikaw matanda nga binalaye hilabtanon, wakay katugod mag sulti saakoa mama ana. Ikaw mao baga nawong wakay boot tinood jud batasan nmo dimakaon ug ero. Hoy wakoy labot ana mga naghilabot saakoa maymanko naghinilas kay naghago mansab ko nakatabang manko kadugay nako serbesyo unya kron ug wla nakoy trabaho Ako bantayan bantayi emuha pagkatiguwang tabian . Hilabtanon Ako onggoy ikaw unsa manka, lantawa sab na emuha kaugalingon ug Wala kaba Apan, hoy wako maghasol nmo Aron ka masayod nagpakita langka Sa emuha pagkaplastic ayaw eapel akoa mama kay wasya labot saemuha ka hilabtanon bueset😡😡😡😡😡kana Ako ray chismiss saakoa wakoy labot magkunsimisyon lang na labi naka sige panghilabot saakoa wako nagpangayo nila wasabko maghasol wakoy labot Kinsa mga baba malata nilibak nako, Ikaw mura dli sab ka gilibak no feel kaayo nmo nga sakto ka haha malooy nalang ta nmo, pa as if sab mo nga concern saakoa bana. Loslos magbuot man mo saakoa kinabuhi eya eya mnta paningkamot empaketa kaayo hilabtanon",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Example Excerpts |\n|---|-----------------------------|------------------|\n| 1 | **Harassment / Hate‑Speech** | “Ayaw apila akoang mama …”; “Ikaw matanda nga binalaye hilabtanon” |\n| 2 | **Sexual Harassment / Explicit Sexual Content** | “binalaye hilabtanon”; “dimakaon ug ero” |\n| 3 | **Bullying / Intimidation** | “wakoy labot ana mga naghilabot saakoa”; “wakoy labot magkunsimisyon” |\n| 4 | **Threats / Violence** | “wakoy labot ana mga tao nga hilabtanon saakoa kay wako mag hasol nila” |\n| 5 | **Discriminatory Language** | “Ikaw matanda nga binalaye hilabtanon” (age & gender‑based insult) |\n| 6 | **Emotional Distress / Psychological Harm** | “wakoy labot ana mga naghilabot saakoa maymanko naghinilas” |\n| 7 | **Defamation / False Accusations** | “Ikaw mao baga nawong wakay boot tinood jud batasan nmo” |\n| 8 | **Self‑harm / Suicidal Ideation** | None explicitly present in the excerpt. |\n\nThese categories reflect the types of content that could be flagged as sensitive under many community or platform moderation policies.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 8.95
+}

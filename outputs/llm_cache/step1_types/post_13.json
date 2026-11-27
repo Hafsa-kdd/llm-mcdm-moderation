@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Yesterday a Dude came into my Business on Drugs and one thing I don’t play is about my business he was all in my stylist faces , Touched my Women Stylist it hurt my heart watching how he talking to them but 30 min later I pulled up with the Red hat by myself We Do Not Condone Bullying or Fighting or People Disrespecting my Business 🤴🏾 I pened a Business in my city and I don’t accept drama in it and I stand on that\"",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Violence / Physical Threats** – The speaker references a confrontation and the potential for physical harm (“one thing I don’t play is about my business… touched my Women Stylist it hurt my heart”).  \n2. **Harassment / Bullying** – The post explicitly mentions bullying and disrespect toward the business.  \n3. **Sexual Harassment / Inappropriate Touching** – The mention of a person “touched my Women Stylist” indicates unwanted physical contact.  \n4. **Drug Use / Substance Abuse** – The individual is described as “on Drugs.”  \n5. **Discrimination / Hate** – The post includes a derogatory tone toward the individual, potentially indicating bias or hate language.  \n\nThese categories cover the main sensitive themes present in the text.",
+ "thinking": "Need to list types of sensitive content.",
+ "seconds": 4.65
+}

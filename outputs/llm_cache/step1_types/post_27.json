@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nNganong gibuhat man nimo nah langga😭😭😭...kalooy ninyong duha oi.nagdungan pa gyud moh.😭😭😭rest in peace mga langga..",
+ "response": "**Types of sensitive content identified:** None.",
+ "thinking": "We need to identify types of sensitive content. The text is in Cebuano. It's a lament. No explicit sensitive content. So answer: none.",
+ "seconds": 1.56
+}

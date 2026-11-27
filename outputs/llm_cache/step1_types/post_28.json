@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSent him 2 cards , then he blocked me without sending me the one he supposed to had sent 😂\nLol I’m not even mad , but this is sad 😂 about some damn monopoly stickers really sir. He too grown for this",
+ "response": "**Types of sensitive content:** None.",
+ "thinking": "We need to extract types of sensitive content. The post seems not sensitive. So answer: none.",
+ "seconds": 1.29
+}

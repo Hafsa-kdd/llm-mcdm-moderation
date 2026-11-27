@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSCAMMER ALERT: Beware mo ani nga tawo by the name of Robinson. Saw a post in this group ingon siya naa sila bakante nga boarding house. Nagkita me in person. Igo ra gitudlo ang bhaus, wa gyud ko pasudla, ang rason naka-AirBNB pa daw. Paid a reservation fee of 4k kay urgent ako need nga makamove in dayun. Asked him for ID and acknowledgement receipt, nag-unya-unya sya sa akoa. So I asked for photo for security nako. Maong nisalig ko at first. He told me nga move in ko sa boarding house nila sa Escarrio by December 25, 4 pm. By 4 pm, giblock nako sa messenger. Gi-try nako ug tawag iya mobile number, ni-ring at first. After 2nd attempt, cannot be reached na ang phone. DONT DO TRANSACTION WITH THIS PERSON. “Choyax” iya name sa fb.",
+ "response": "**Types of sensitive content present in the post**\n\n1. **Defamation / Potential defamation** – The post accuses a specific individual (“Robinson” / “Choyax”) of fraudulent behavior and scams.  \n2. **Personal identifying information** – The author mentions the alleged scammer’s real‑world name, Facebook username, and details about a specific location (Escarrio boarding house) that could be used to identify the person.  \n3. **Scam / Fraud warning** – The content describes a financial scam (payment of a reservation fee) and advises others not to transact with the individual.  \n4. **Harassment / Threat** – By publicly calling out the person and urging others to avoid them, the post could be considered a form of targeted harassment.  \n\nThese are the primary categories of sensitive content that appear in the excerpt.",
+ "thinking": "We need to list types of sensitive content. This post includes harassment? It's a scam warning, includes personal name, possibly doxxing, but it's a warning. Sensitive content types: defamation, personal data, scam. So answer list.",
+ "seconds": 2.74
+}

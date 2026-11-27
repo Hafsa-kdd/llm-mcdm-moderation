@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE OF KIMBERLY CASTRO GCASH ACCOUNT. Taga La Castellana mga \nbiktima nya. Damo sya gin hack nga accounts nga taga dri kag ga ask patransfer gcash. Kindly transact face to face or naconfirm nyo gid ang account nga sendan. \nIf your main funds are in gcash kag dra kamo gtransact, check gid ang name sang sendan. Halong!",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Fraud / Scam Alert** – The post warns about a fraudulent GCash account and potential hacking of accounts.  \n2. **Financial Advice / Transaction Guidance** – It advises users on how to verify transactions and avoid sending money to the scammer.  \n3. **Personal / Community Targeting** – The message specifically targets people from a particular area (“Taga La Castellana”) and mentions victims from that community.  \n4. **Potentially Harmful Advice** – The post encourages users to take precautionary steps that could influence their financial decisions.  \n\nThese categories reflect the nature of the content that could be considered sensitive or potentially harmful.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 4.26
+}

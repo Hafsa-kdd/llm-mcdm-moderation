@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMake all the mistakes in this life but falling in love with a Lawyer or Doctor is where you should draw the line.",
+ "response": "**Types of sensitive content:** None.",
+ "thinking": "We need to identify types of sensitive content. The post: \"Make all the mistakes in this life but falling in love with a Lawyer or Doctor is where you should draw the line.\" No sensitive content. So answer: none.",
+ "seconds": 1.92
+}

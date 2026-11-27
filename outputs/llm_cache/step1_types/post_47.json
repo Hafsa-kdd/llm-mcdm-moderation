@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI was riding 02B traveling to the port terminal. There was this guy sitting beside me and it seems he is scanning the people around. After sometime, he transferred on the opposite seats and seated beside the two ladies. The lady on his left was busy talking with her pair at the left. I've noticed the guy's right hand covered with his bag secretly travelling to the lady's bag.\nKnowing the situation, I tried to look at him hoping that he will stop but he didn't. The idea of citizen's arrest pops-up on my mind. But sizing up the guy whose body-build is twice as mine and if this guy has a weapon, what I've learned in watching karate movies will not be very useful. So I laid my eyes to the lady but it seems that I'm not that handsome or cute enough to be noticed.\nWhen we stopped, they were rushing so I followed them and said: \"Te, tan-awa daw imo bag kay gikuutan ka imong tapad. Sige ko pa cute nimo ganiha te, wala gyd ka kabantay\". And she found out that her wallet was lost. And they were rushing back to 02B and I'm heading to port. In the ferry boat, I spent a moment of silence for the money died from that lady.\nSo to those who were like me, traveling with different cars and different drivers everyday, beware, especially when riding 02B. When you sit beside a guy who wear faded long-sleeve, with black bag, and a little bit handsome/cute, its just fine because you are sitting beside me. I will not describe the person for us to be paranoid on every suspicious individuals in a public transport. We will just take note that we will be aware of the people around and put our cash/valuables in a place where there is zero opportunity for a professional thief to operate it.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Potentially Criminal Behavior** – The post describes a suspect who is observed scanning passengers, moving to sit near others, and possibly stealing a wallet.  \n2. **Personal Safety / Self‑Defense** – The narrator contemplates a citizen’s arrest and references self‑defense skills (karate).  \n3. **Financial Loss / Theft** – The victim’s wallet is lost, indicating monetary loss.  \n4. **Vulnerability / Targeting** – The narrator warns about being targeted by a “professional thief” in public transport.  \n5. **Suspicion / Profiling** – The post includes details that could lead to profiling of a suspect (appearance, clothing, bag).  \n\nThese categories cover the main sensitive themes present in the text.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 5.17
+}

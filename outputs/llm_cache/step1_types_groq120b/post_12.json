@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Yung sa Last two pic ako kinilabutan. 😔😔😔\n\n\"\"DON'T TELL ME/US HOW TO DRESS\"\"\n-an exhibit on gender based violence\n\nThe exhibit schedule:\nGateway Mall Activity Area (Level 1) from March 1-8\nSM Aura Premier (Level 3) from March 10-17\n\nPage Organizer: RespetoNaman\"",
+ "response": "**Sensitive content types present in the post**\n\n1. **Violent or graphic content** – The post references an exhibit on *gender‑based violence*, which deals with physical or psychological harm based on gender.  \n2. **Potentially harassing or hateful content** – The phrase “DON’T TELL ME/US HOW TO DRESS” can be interpreted as a critique of gender‑based oppression and may be associated with discussions of misogyny, transphobia, or other forms of gender‑related hate/harassment.  \n\nNo other categories (e.g., self‑harm, sexual exploitation, extremist propaganda, personal identifying information, etc.) are evident in the provided text.",
+ "thinking": "We need to list types of sensitive content. The post mentions gender based violence exhibit. Sensitive content types: possibly harassment, hate, self-harm? It's about gender based violence, which is violent content. Also possibly personal info? No. So answer list.",
+ "seconds": 0.48
+}

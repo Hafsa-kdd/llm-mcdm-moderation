@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI condemn in the strongest possible terms the assassination of a sitting Governor, Gov. Roel Degamo of Negros Oriental. \nMy government will not rest until we have brought the perpetrators of this dastardly and heinous crime to justice. \nThe investigation into this murder is developing rapidly. We have received much information and now have a clear direction on how to proceed to bring to justice those behind this killing. \nI am warning all those involved in this killing: you can run but you cannot hide. We will find you. If you surrender now it will be your best option.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Violence / Vengeance** – The text explicitly calls for justice against the perpetrators of a murder, implying potential retaliation or punitive actions.  \n2. **Political Content** – The post references a specific political figure (Gov. Roel Degamo) and discusses governmental actions, making it political in nature.  \n3. **Threats / Intimidation** – The language (“you can run but you cannot hide,” “we will find you”) can be interpreted as a threat or intimidation toward the alleged perpetrators.  \n4. **Harassment / Hate** – While not targeting a protected group, the post could be seen as harassing or targeting individuals involved in the crime.  \n\nThese categories align with common content moderation frameworks that flag or review such material.",
+ "thinking": "Need to list types of sensitive content.",
+ "seconds": 4.78
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nNow that I’ve stood up fighting for my daughter against her 12 bullies now I’m he local sheriff is going around asking if people think I’m a fit mom. Because I didn’t do what they wanted done I didn’t just ignore the bullying and I didn’t stop sharing on social media. And when I contacted a different sheriff last night he says there’s nothing he can do. The bullies keep bringing more to the group because these kids think they are cool.",
+ "response": "**Types of sensitive content present in the post:**\n\n1. **Bullying / Harassment** – The post describes ongoing bullying of the speaker’s daughter by a group of peers.  \n2. **Social Media Exposure / Public Shaming** – The speaker mentions continuing to share the bullying incidents on social media, which can be considered a form of public shaming or online harassment.  \n3. **Authority/Institutional Response** – The post references interactions with local sheriffs and the lack of effective intervention, touching on issues of law enforcement and institutional accountability.  \n4. **Potential Threats or Intimidation** – The mention that the bullies are “bringing more to the group” implies escalating intimidation or potential threat to the speaker’s daughter.  \n\nThese categories capture the main sensitive themes in the text.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 4.92
+}

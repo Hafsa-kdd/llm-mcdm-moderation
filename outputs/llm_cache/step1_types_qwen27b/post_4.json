@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\njust watch p**n at this point!!",
+ "response": "The post contains sexually explicit language (specifically, a censored reference to a male genitalia). Therefore, the type of sensitive content is:\n\n**Sexually Explicit Content / Profanity**",
+ "thinking": null,
+ "seconds": 20.19
+}

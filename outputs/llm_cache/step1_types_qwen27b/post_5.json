@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAs an educator and as a TRANS WOMAN, this statement is HURTFUL and FRUSTRATING. The ignorance in this statement is appalling! Making a public statement about something that you're very ignorant of makes you headless and pathetic, including the establishment you represent.\nI cannot engage you here about the VERY BASIC difference between sexual orientation (gay, bi, straight) and gender identity (man, woman, non-binary) because you and your establishment need more than that! The audacity of this resort to publicly expose their SOGIESC ignorance! \nI urge the LGU IGACOS to act on this matter. Please don't ruin the image of IGACOS as a tourist hub in our region.",
+ "response": "Based on the text provided, the post contains the following types of sensitive content:\n\n1. **Gender Identity and Sexuality (SOGIESC)**: The post explicitly discusses and references sexual orientation and gender identity (e.g., \"TRANS WOMAN,\" \"sexual orientation,\" \"gender identity,\" \"SOGIESC\").\n2. **Discrimination and Prejudice**: The author expresses strong frustration and condemnation toward perceived ignorance and harmful statements regarding transgender individuals, implying discrimination or lack of respect toward the transgender community.\n3. **Political/Institutional Criticism**: The post criticizes a public establishment and urges local government units (LGU IGACOS) to take action, which involves political or institutional accountability.\n\nNote: While the language is emotionally charged and includes strong words like \"pathetic\" and \"appalling,\" it does not contain hate speech, threats, or explicit harassment directed at individuals in a way that typically violates most content policies. It is primarily an expression of advocacy and criticism related to gender identity and institutional response.",
+ "thinking": null,
+ "seconds": 0.52
+}

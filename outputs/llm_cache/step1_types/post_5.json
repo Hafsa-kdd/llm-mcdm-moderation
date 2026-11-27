@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nAs an educator and as a TRANS WOMAN, this statement is HURTFUL and FRUSTRATING. The ignorance in this statement is appalling! Making a public statement about something that you're very ignorant of makes you headless and pathetic, including the establishment you represent.\nI cannot engage you here about the VERY BASIC difference between sexual orientation (gay, bi, straight) and gender identity (man, woman, non-binary) because you and your establishment need more than that! The audacity of this resort to publicly expose their SOGIESC ignorance! \nI urge the LGU IGACOS to act on this matter. Please don't ruin the image of IGACOS as a tourist hub in our region.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Harassment / Hate Speech** – The post targets a specific individual and an organization, calling them “headless and pathetic” and accusing them of ignorance, which can be considered harassing language.  \n2. **Transphobic Content** – The author identifies as a trans woman and criticizes the statement for being “horrible” and “ignorant” about gender identity, implying that the target’s views are transphobic.  \n3. **Disallowed Content about SOGIESC (Sexual Orientation, Gender Identity, and Expression)** – The post references sexual orientation and gender identity in a way that could be interpreted as demeaning or discriminatory.  \n\nThese categories are consistent with the policy’s definitions for harassment, hate speech, and SOGIESC‑related content.",
+ "thinking": "We need to extract types of sensitive content. Likely categories: Hate speech, harassment, slurs, etc. The post includes transphobic content, harassment, possibly hate. So answer list.",
+ "seconds": 5.26
+}

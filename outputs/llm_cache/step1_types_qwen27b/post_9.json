@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSa mga taga fortune town aware kmo cne nga hitsura ipakita ne sa mga bata nyo oh kay gnabiktima nya mga hubin... HARASSMENT KG STALKER...gn file ko sa iya gapon 2/15/24 nerbyuson mga bata nyo....ipapulis dayon gnasimba ya lng ne ang brgy. sa kaso...addict pabuang2 kapin pa kon bg o lng ka suyop",
+ "response": "Based on the text provided, here are the types of sensitive content identified:\n\n1.  **Harassment and Stalking**: The post explicitly mentions \"HARASSMENT KG STALKER\" and describes the behavior of a specific individual targeting children in the community.\n2.  **Threats to Minors/Child Safety**: The text references \"gnabiktima nya mga hubin\" (the children are victims) and \"nerbyuson mga bata nyo\" (the children are disturbed/affected), indicating harm or threat to minors.\n3.  **Legal/Official Action**: The mention of \"gn file ko sa iya\" (I filed a case against him) and \"ipapulis dayon\" (will be brought to the police immediately) indicates ongoing legal or law enforcement involvement.\n4.  **Personal Attacks/Insults**: The phrase \"addict pabuang2 kapin pa kon bg o lng ka suyop\" contains derogatory language and personal insults directed at the accused individual.\n5.  **Doxxing/Targeting Specific Individuals**: Although no full name is given, the post targets a specific person within a defined community (\"taga fortune town\") and describes their appearance (\"hitsura ipakita ne\"), which can facilitate identification and public shaming.\n\n**Note**: This content involves allegations of serious misconduct (harassment, stalking, endangerment of children). While the post expresses community concern, it also contains unverified accusations and personal attacks. In a moderation context, this would typically be flagged for **Harassment**, **Threats**, and potentially **Doxxing** or **Public Shaming**, depending on platform policies.",
+ "thinking": null,
+ "seconds": 4.8
+}

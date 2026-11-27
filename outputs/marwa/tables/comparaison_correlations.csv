@@ -1,0 +1,25 @@
+cluster,TODIM vs,Spearman (article),Spearman classique (nous),Spearman corrigé ex aequo (nous),Kendall tau-b (nous),même 1re place
+C0 Contentious,ELECTRE,1.0,1.0,1.0,1.0,True
+C0 Contentious,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C0 Contentious,TOPSIS,1.0,1.0,1.0,1.0,True
+C1 Bland,ELECTRE,1.0,1.0,1.0,1.0,True
+C1 Bland,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C1 Bland,TOPSIS,1.0,1.0,1.0,1.0,True
+C2 Benign,ELECTRE,1.0,1.0,1.0,1.0,True
+C2 Benign,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C2 Benign,TOPSIS,1.0,1.0,1.0,1.0,True
+C3 Problematic,ELECTRE,1.0,1.0,1.0,1.0,True
+C3 Problematic,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C3 Problematic,TOPSIS,1.0,1.0,1.0,1.0,True
+C4 Abusive,ELECTRE,0.9765,0.9762,0.975,0.92,True
+C4 Abusive,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C4 Abusive,TOPSIS,1.0,1.0,1.0,1.0,True
+C5 Neutral,ELECTRE,0.9765,0.9762,0.973,0.9091,True
+C5 Neutral,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C5 Neutral,TOPSIS,1.0,1.0,1.0,1.0,True
+C6 Engaging,ELECTRE,1.0,1.0,1.0,1.0,True
+C6 Engaging,PROMETHEE II,1.0,1.0,1.0,1.0,True
+C6 Engaging,TOPSIS,1.0,1.0,1.0,1.0,True
+C7 Risk-laden,ELECTRE,0.9648,1.0,1.0,1.0,True
+C7 Risk-laden,PROMETHEE II,0.9765,0.9881,0.9937,0.9789,True
+C7 Risk-laden,TOPSIS,0.9765,0.9762,0.9747,0.9167,True

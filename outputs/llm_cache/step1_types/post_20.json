@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\n\"Don't apply to GECKO Company the handler names are HAO NGUYEN qnd TRANG NGUYEN thats their names in Skype. I worked with them for 7 months and they didn't pay my last month salary. Also they promised me with lots of students but the truth is they can only give 1 to 3 students per day and that's only 30 mins then they only pay 90 pesos. I waited for so long because im hoping that the student will increase but it won't. I only got 4k to 6k pesos a month salary they will not allow you to work with other company. Also they are always delayed in giving salaries. And lastly they won't understand your situation if you want to resign because the income wasn't even enough to pay bills because of low income. I ask them ahead of time that i will resign because of that waiting period for 7 months that hoping to increase my income. I had lots of debts now. So PLEASE DON'T APPLY AND DO THE SAME MISTAKE LIKE WHAT I DID. I SUFFER AND SACRIFICE A LOT.\"",
+ "response": "**Types of Sensitive Content Identified in the Post**\n\n| # | Sensitive Content Category | Example from the Post |\n|---|----------------------------|-----------------------|\n| 1 | **Personal Identifiers** | “HAO NGUYEN”, “TRANG NGUYEN” (full names) |\n| 2 | **Employment/Salary Information** | “didn't pay my last month salary”, “only 4k to 6k pesos a month salary”, “they only pay 90 pesos” |\n| 3 | **Negative Workplace Experience / Harassment** | “they promised me with lots of students but the truth is they can only give 1 to 3 students per day”, “they are always delayed in giving salaries”, “they won't understand your situation if you want to resign” |\n| 4 | **Financial Hardship / Debt** | “I had lots of debts now”, “income wasn't even enough to pay bills” |\n| 5 | **Advice/Warning to Others** | “PLEASE DON'T APPLY”, “DO THE SAME MISTAKE” |\n\nThese categories capture the potentially sensitive aspects of the content, such as personal identifiers, employment details, negative workplace experiences, financial hardship, and public advice.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 6.71
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nMy beautiful princess. It’s a shame this sweet girl goes through bullying everyday at school. Something needs to be done about the bullying at New Madrid Elementary. No child deserve the meanness of other children.",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Bullying / Harassment** – The post explicitly mentions a child being bullied daily at school.  \n2. **Child Welfare / Abuse** – The reference to a child suffering from bullying raises concerns about the child’s safety and well‑being.  \n3. **Mental Health / Emotional Distress** – The mention of “meanness” and the impact on the child implies potential emotional or psychological harm.",
+ "thinking": "Need to list types of sensitive content: bullying, child abuse, harassment, possibly mental health.",
+ "seconds": 3.17
+}

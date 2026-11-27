@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\njust watch p**n at this point!!",
+ "response": "**Sensitive content type:**  \n- **Sexual/Adult content (explicit pornographic material)**",
+ "thinking": "User wants to extract types of sensitive content. The post contains porn. So type: sexual content, explicit sexual material.",
+ "seconds": 0.55
+}

@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nHe is so abusive yet she is at the door pretending to be only the phone, \nlying and trying to intimidate him in to thinking she called the cops all so she could beg to talk to him. Interesting",
+ "response": "**Types of sensitive content identified in the post:**\n\n1. **Domestic Violence / Abuse** – The post references “He is so abusive,” indicating a situation involving physical or emotional abuse.  \n2. **Manipulation / Intimidation** – The mention of “lying and trying to intimidate him” points to deceptive or coercive behavior.  \n3. **Potential Threats / False Reporting** – The claim that she “called the cops” (though possibly fabricated) involves a false or misleading statement about law‑enforcement involvement.  \n\nThese categories cover the main sensitive themes present in the text.",
+ "thinking": "Need list of sensitive content types.",
+ "seconds": 3.8
+}

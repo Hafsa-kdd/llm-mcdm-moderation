@@ -1,0 +1,194 @@
+post_id,type
+1,Harassment / Targeted Abuse
+1,Defamation / False or Unverified Allegations
+1,Doxxing / Location-Specific Targeting
+1,Threatening or Intimidating Tone
+1,Potential Incitement to Hostility
+2,Hate speech
+2,Harassment or threats
+2,Explicit violence or gore
+2,Personal information (PII)
+2,Misinformation or disinformation
+2,Sexually explicit content
+2,Self-harm or suicide references
+3,Personally Identifiable Information (PII)
+3,Hate speech
+3,Harassment or threats
+3,Explicit sexual content
+3,Violence or gore
+5,Gender Identity and Sexuality (SOGIESC)
+5,Discrimination and Prejudice
+5,Political/Institutional Criticism
+6,Gender Stereotypes and Misogyny
+6,Religious Intolerance and Coercion
+6,Moral Judgment and Shaming
+6,Potential for Harassment or Discrimination
+7,Domestic Violence / Intimate Partner Violence
+7,Physical Assault
+7,Property Damage
+8,Sexual Explicit Content / Nudity Request
+8,Harassment / Unwanted Sexual Advances
+8,Profanity
+9,Harassment and Stalking
+9,Threats to Minors/Child Safety
+9,Legal/Official Action
+9,Personal Attacks/Insults
+9,Doxxing/Targeting Specific Individuals
+11,Reasoning
+12,Gender-based violence
+13,Allegations of Illegal Activity / Drug Use
+13,Harassment / Inappropriate Physical Contact
+13,Threats / Implied Violence
+13,Workplace Conflict / Business Dispute
+13,Emotional Distress / Victimhood Narrative
+14,Minor’s Privacy / PII (Personally Identifiable Information)
+14,Bullying / Harassment Context
+15,Misinformation / False Claims
+15,Privacy-Related Content (User-Generated)
+15,Potential for Harm / Deceptive Practices
+15,No Explicitly Sensitive Personal Information (PII) Revealed
+15,Misinformation / False Legal Claims
+15,Deceptive Practices / Social Engineering
+15,Privacy-Related Discourse
+15,Threatening Language
+16,Sexual Violence and Assault
+16,Domestic Violence
+16,Trauma and Psychological Distress
+16,Systemic Failure/Injustice
+17,Political Content / Partisan Advocacy
+17,Hate Speech / Hostile Language
+17,Misinformation / Unsubstantiated Claims
+17,Toxicity / Aggressive Tone
+17,Health-Related Context (Pandemic)
+18,Religious Bias and Generalization
+18,Controversial Social and Political Issues
+18,Allegations of Double Standards in Free Speech
+18,Potential for Incitement or Harassment
+19,Discrimination and Stigmatization of a Protected Group
+19,Religious Intolerance and Misuse of Religious Texts
+19,Conspiracy Theory / Misinformation
+19,Incitement to Hostility
+20,Personally Identifiable Information (PII)
+20,Defamatory or Negative Business Claims
+20,Emotional Distress and Personal Financial Hardship
+20,Call to Action with Potential for Harassment
+21,Graphic/Disgusting Imagery References
+21,Health and Safety Hazard
+21,Allegations of Negligence/Illegal Activity
+22,Mental Health Stigma
+22,Generational Stereotyping
+22,Dismissiveness/Shaming
+22,Confrontational Tone
+23,Violence and Graphic Injury
+23,Homicide/Murder
+23,Criminal Activity and Law Enforcement Action
+23,Real-World Harm to a Named Individual
+24,Depression
+24,Suicidal Ideation / Self-Harm Themes
+25,Psychological Abuse / Domestic Violence
+25,Mental Health Struggles
+25,Emotional Distress / Vulnerability
+26,Violence and Assassination
+26,Political Violence/Targeted Killing
+26,Threats/Intimidation
+27,Death / Bereavement
+27,Grief / Emotional Distress
+28,Hate speech or discrimination
+28,Harassment or threats
+28,Explicit sexual content
+28,Violence or gore
+28,Personal identifiable information (PII)
+28,Illegal acts
+28,Self-harm or suicide references
+29,Animal Cruelty and Violence
+29,Graphic Descriptions of Pain and Suffering
+29,Police Misconduct/Abuse of Force
+29,Emotional Distress and Grief
+29,Controversial Social/Political Topic
+30,Financial Scam/Fraud Warning
+30,Impersonation/Identity Theft
+30,Personal Security Concern
+31,Threats/Intimidation
+31,Targeted Harassment
+31,Emotional Manipulation/Fear-Mongering
+32,Account Compromise Alert
+32,Potential Social Engineering
+32,Spam or Deceptive Content
+32,Security/Account Integrity Issue
+33,Doxxing / PII Exposure
+33,Harassment / Bullying
+33,Defamation / Unverified Allegations
+33,Privacy Violation
+34,Personally Identifiable Information (PII)
+34,Unverified Accusations / Defamation
+34,Incitement to Harassment or Vigilante Justice
+34,Privacy Violation
+35,Personal Information / PII (Personally Identifiable Information)
+35,Allegations of Fraud/Scam
+35,Financial Security Warning
+36,Doxxing / PII (Personally Identifiable Information) Exposure
+36,Harassment / Public Shaming
+36,Allegations of Fraud/Scam
+36,Potential Incitement to Real-World Harm
+37,Political Criticism/Generalization
+37,Implication of Bad Faith
+38,A public figure’s statement (Elon Musk pledging to fund legal challenges).
+38,A political/legal topic (hate speech legislation in Ireland).
+38,A rhetorical question about the potential implications of such laws.
+38,Hate speech
+38,Harassment or threats
+38,Explicit violence or gore
+38,Sexual content
+38,Personal private information (doxxing)
+38,Illegal acts or instructions
+39,Generalization/Stereotyping
+39,Discrimination/Bias
+39,Harmful Social Norms
+40,Racial/Ethnic Generalization and Stereotyping
+40,Misinformation/Disinformation
+40,Hostile/Aggressive Tone
+40,Targeted Dismissal of Identity
+41,Suicidal Ideation / Self-Harm Risk
+41,Mental Health Crisis
+42,Mental Health / Emotional Distress
+42,Interpersonal Conflict / Betrayal
+42,Vulnerability / Helplessness
+43,Identity Theft
+43,Harassment/Stalking
+43,Threats of Violence/Intimidation
+43,Personal Information Disclosure (PII)
+43,Mental Health Distress
+44,No Traditional Sensitive Content Detected
+44,Potentially Sensitive or Negative Elements
+45,Defamation/Reputation Damage
+45,Personal Identifiable Information (PII)
+45,Financial Fraud Allegation
+45,Harassment/Doxxing Risk
+46,Domestic Abuse / Intimate Partner Violence
+46,Intimidation and Coercion
+46,Deception and Manipulation
+46,Potential Threat of Harm (Implied)
+47,Depiction of Criminal Activity
+47,Potential for Public Safety Concerns
+47,Mention of Potential Violence/Weapons
+47,Emotional Distress
+48,Harassment and Bullying
+48,Defamation/Reputational Harm
+48,Mental Health Stigmatization
+48,Political Disinformation/Partisan Attack
+48,Slurs and Vulgar Language
+49,Family Conflict / Domestic Dispute
+49,Personal Attacks / Insults
+49,Mental Health / Emotional Distress
+49,Privacy Violation / Gossip
+49,Potential Harassment or Bullying
+50,Threats of Violence / Intimidation
+50,Glorification or Endorsement of Violence
+50,Hate Speech / Targeted Harassment
+51,Stalking
+51,Harassment
+51,Fear/Threats to personal safety
+52,Bullying and Harassment
+52,Child Safety and Welfare
+52,Conflict with Law Enforcement/Authority
+52,Social Media Amplification of Conflict

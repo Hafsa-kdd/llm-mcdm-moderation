@@ -1,0 +1,9 @@
+cluster article,critères communs (sur 3),nos critères
+0 Contentious,1,"Diversity and rights advocacy, Ethical and business conduct, Misinformation and communication"
+1 Bland,1,"Diversity and rights advocacy, Harassment and abuse, Misinformation and communication"
+2 Benign,1,"Harassment and abuse, Health, well-being, and public concerns, Personal experiences and impacts"
+3 Problematic,1,"Ethical and business conduct, Harassment and abuse, Safety and legal issues"
+4 Abusive,0,"Diversity and rights advocacy, Expressions and public engagement, Social and political discourse"
+5 Neutral,2,"Diversity and rights advocacy, Expressions and public engagement, Harassment and abuse"
+6 Engaging,0,"Expressions and public engagement, Harassment and abuse, Personal experiences and impacts"
+7 Risk-laden,2,"Diversity and rights advocacy, Harassment and abuse, Safety and legal issues"

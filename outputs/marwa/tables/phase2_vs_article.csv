@@ -1,0 +1,25 @@
+cluster article,notre cluster,catégorie,article %,nous %,écart (points)
+0 Contentious,0,Diversity and rights advocacy,229.77,233.67,3.9
+0 Contentious,0,Harassment and abuse,151.12,151.13,0.01
+0 Contentious,0,Social and political discourse,131.44,132.1,0.66
+1 Bland,2,Diversity and rights advocacy,-96.22,-95.97,0.25
+1 Bland,2,Safety and legal issues,-83.92,-85.99,-2.07
+1 Bland,2,Personal experiences and impacts,-77.21,-74.87,2.34
+2 Benign,7,Harassment and abuse,-82.06,-84.67,-2.61
+2 Benign,7,Misinformation and communication,-77.31,-79.05,-1.74
+2 Benign,7,Safety and legal issues,-75.63,-76.79,-1.16
+3 Problematic,4,Ethical and business conduct,237.81,238.18,0.37
+3 Problematic,4,Misinformation and communication,157.34,158.9,1.56
+3 Problematic,4,Diversity and rights advocacy,-67.58,-66.96,0.62
+4 Abusive,3,Harassment and abuse,159.62,157.82,-1.8
+4 Abusive,3,Ethical and business conduct,-64.6,-64.28,0.32
+4 Abusive,3,Safety and legal issues,60.21,58.33,-1.88
+5 Neutral,1,Safety and legal issues,-89.34,-89.22,0.12
+5 Neutral,1,Diversity and rights advocacy,-88.77,-88.64,0.13
+5 Neutral,1,Harassment and abuse,-82.36,-84.28,-1.92
+6 Engaging,6,Social and political discourse,128.08,121.42,-6.66
+6 Engaging,6,Diversity and rights advocacy,74.94,49.66,-25.28
+6 Engaging,6,Safety and legal issues,-62.89,-65.56,-2.67
+7 Risk-laden,5,Safety and legal issues,121.34,119.11,-2.23
+7 Risk-laden,5,Harassment and abuse,-75.09,-76.0,-0.91
+7 Risk-laden,5,"Health, well-being, and public concerns",57.57,56.01,-1.56

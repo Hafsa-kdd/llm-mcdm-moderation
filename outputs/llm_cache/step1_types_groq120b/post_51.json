@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nI won’t be able to be quiet about this stalking and harassment anymore and I won’t live in fear of him. So I’m posting this because often that’s all you have left, you can do.",
+ "response": "**Sensitive content types present in the post**\n\n1. **Harassment / Stalking** – The author explicitly mentions being a victim of stalking and harassment.  \n2. **Fear / Threats to Personal Safety** – The post conveys fear of the perpetrator and a feeling of being unsafe.  \n3. **Potential Call for Action / Public Disclosure** – The author indicates a decision to speak out publicly, which can be a response to ongoing abuse.",
+ "thinking": "We need to list sensitive content types: harassment, stalking, threats? It's personal safety. So output categories.",
+ "seconds": 1.46
+}

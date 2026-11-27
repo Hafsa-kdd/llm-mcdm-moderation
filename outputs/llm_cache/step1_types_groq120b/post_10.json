@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nThis online space hasn’t been a nice place to be lately, I’ve blocked about 5 people in the past week. 🥴harassment is shit!",
+ "response": "**Sensitive content types present in the post:**\n\n- **Harassment** (the user mentions being harassed and blocking people because of it)",
+ "thinking": "We need to list sensitive content types: harassment. Also maybe self-harm? No. So answer.",
+ "seconds": 0.38
+}

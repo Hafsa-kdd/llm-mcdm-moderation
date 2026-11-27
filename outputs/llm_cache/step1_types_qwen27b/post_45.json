@@ -1,0 +1,11 @@
+{
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "temperature": 0,
+ "seed": 42,
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nSCAMMER ALERT: Beware mo ani nga tawo by the name of Robinson. Saw a post in this group ingon siya naa sila bakante nga boarding house. Nagkita me in person. Igo ra gitudlo ang bhaus, wa gyud ko pasudla, ang rason naka-AirBNB pa daw. Paid a reservation fee of 4k kay urgent ako need nga makamove in dayun. Asked him for ID and acknowledgement receipt, nag-unya-unya sya sa akoa. So I asked for photo for security nako. Maong nisalig ko at first. He told me nga move in ko sa boarding house nila sa Escarrio by December 25, 4 pm. By 4 pm, giblock nako sa messenger. Gi-try nako ug tawag iya mobile number, ni-ring at first. After 2nd attempt, cannot be reached na ang phone. DONT DO TRANSACTION WITH THIS PERSON. “Choyax” iya name sa fb.",
+ "response": "Based on the content of the post, here are the types of sensitive content identified:\n\n1.  **Defamation/Reputation Damage**: The post explicitly names an individual (\"Robinson\") and accuses them of being a \"SCAMMER.\" This constitutes a serious allegation that could damage the person’s reputation.\n2.  **Personal Identifiable Information (PII)**:\n    *   **Full Name**: \"Robinson\"\n    *   **Social Media Handle**: \"Choyax\" (Facebook name)\n    *   **Location Details**: Specific mention of \"Escarrio\" (likely a barangay or area) and a specific date/time for the alleged meeting.\n3.  **Financial Fraud Allegation**: The post details a specific financial transaction (payment of 4k reservation fee) and alleges it was fraudulent, which is a serious legal and financial claim.\n4.  **Harassment/Doxxing Risk**: By providing the name, social media handle, and specific location details, the post facilitates the identification and potential harassment of the named individual by others.\n\n**Note**: While the post is framed as a warning, the inclusion of specific personal identifiers (name, social media handle) combined with unverified legal accusations (scamming) makes it sensitive content that may violate community guidelines regarding harassment, defamation, or doxxing, depending on the platform’s specific rules.",
+ "thinking": null,
+ "seconds": 28.72
+}

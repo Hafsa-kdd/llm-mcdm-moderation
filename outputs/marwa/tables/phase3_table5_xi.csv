@@ -1,0 +1,9 @@
+,C0 Contentious,C1 Bland,C2 Benign,C3 Problematic,C4 Abusive,C5 Neutral,C6 Engaging,C7 Risk-laden
+Content Removal,1.0,0.79,1.0,1.0,1.0,1.0,0.9094,1.0
+Content Demotion,0.8772,0.902,0.0,0.0,0.0,0.0,0.0,0.0
+Account Suspension,0.624,0.4416,0.8844,0.7514,0.9465,0.9324,0.7969,0.7012
+Permanent Bans,0.397,0.4416,0.7493,0.8839,0.8888,0.8132,0.6693,0.6747
+Warning Labels,0.0,1.0,0.0,0.0,0.4309,0.5575,0.2288,0.2616
+Age Restrictions,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Shadow Banning,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Appeals Process,0.0,0.0,0.0,0.0,0.368,0.0,1.0,0.2616

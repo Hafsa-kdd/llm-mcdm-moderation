@@ -1,0 +1,25 @@
+cluster,rang,catégorie,écart %,niveau,cluster article
+0,1,Diversity and rights advocacy,233.67,Extremely high,0 Contentious
+0,2,Harassment and abuse,151.13,Very high,0 Contentious
+0,3,Social and political discourse,132.1,Very high,0 Contentious
+1,1,Safety and legal issues,-89.22,Low,5 Neutral
+1,2,Diversity and rights advocacy,-88.64,Low,5 Neutral
+1,3,Harassment and abuse,-84.28,Low,5 Neutral
+2,1,Diversity and rights advocacy,-95.97,Low,1 Bland
+2,2,Safety and legal issues,-85.99,Low,1 Bland
+2,3,Social and political discourse,-85.16,Low,1 Bland
+3,1,Harassment and abuse,157.82,Very high,4 Abusive
+3,2,Ethical and business conduct,-64.28,Low,4 Abusive
+3,3,Safety and legal issues,58.33,High,4 Abusive
+4,1,Ethical and business conduct,238.18,Extremely high,3 Problematic
+4,2,Misinformation and communication,158.9,Very high,3 Problematic
+4,3,Diversity and rights advocacy,-66.96,Low,3 Problematic
+5,1,Safety and legal issues,119.11,Very high,7 Risk-laden
+5,2,Harassment and abuse,-76.0,Low,7 Risk-laden
+5,3,Diversity and rights advocacy,-57.83,Low,7 Risk-laden
+6,1,Social and political discourse,121.42,Very high,6 Engaging
+6,2,Safety and legal issues,-65.56,Low,6 Engaging
+6,3,Personal experiences and impacts,-63.32,Low,6 Engaging
+7,1,Harassment and abuse,-84.67,Low,2 Benign
+7,2,Misinformation and communication,-79.05,Low,2 Benign
+7,3,Safety and legal issues,-76.79,Low,2 Benign

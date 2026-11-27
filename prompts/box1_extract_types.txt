@@ -1,0 +1,2 @@
+Please extract the types of sensitive content from the following post:
+{post}

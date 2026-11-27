@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBEWARE OF THIS WOMAN BECAUSE IT JUST HAPPENED HERE IN MVELEZ NEXT TO OUR BRANCH AT PATTYS BAKESHOP THAT WE WORK FOR.. BUDOL GANG CHEATERS BROUGHT 28K TO THE DENTAL CLINIC.. HE WILL PRETEND TO BE A CUSTOMER.. BRING THE NAME OF THE OWNER TO THE COMPANY.. WHEN THERE ARE SO MANY CHEATERS",
+ "response": "**Sensitive content types identified in the post:**\n\n1. **Defamation** – Accusations that a specific individual (the woman) is involved in wrongdoing (cheating, fraud).  \n2. **Harassment** – The post targets a particular person with negative claims and urges others to be wary of her.",
+ "thinking": "We need to list types of sensitive content. The post includes harassment, defamation, possibly hate? It's about a woman, accusations. So categories: defamation, harassment, possibly hate? It's not hate. So defamation, harassment. Also possibly threats? No. So answer.",
+ "seconds": 221.59
+}

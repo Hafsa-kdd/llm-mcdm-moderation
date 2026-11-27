@@ -1,0 +1,13 @@
+{
+ "model": "gpt-oss:20b",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "think": "low",
+ "prompt": "Please extract the types of sensitive content from the following post:\nBullying is so weird. Why are you mad that I look strange?",
+ "response": "**Sensitive content types identified in the post:**\n\n- **Harassment / Bullying** – The post references bullying and questions why someone is upset, indicating a hostile or harassing context.",
+ "thinking": "We need to list types of sensitive content. The post: \"Bullying is so weird. Why are you mad that I look strange?\" Sensitive content types: harassment, bullying, possibly hate? It's bullying. Also possibly harassment. So answer: Harassment / bullying.",
+ "seconds": 2.61
+}
